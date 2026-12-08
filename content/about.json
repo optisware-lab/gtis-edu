@@ -1,0 +1,13 @@
+{
+  "_status": "Vision, mission and values below are DRAFT copy written from verified facts. They must be approved or replaced by the school before launch. The proprietor welcome is empty until the school supplies an approved message.",
+  "vision": "To be a school where every child is treasured, and where excellence and integrity shape confident young people ready to serve Ghana and the world.",
+  "mission": "To nurture curious minds and develop confident, responsible learners through quality teaching, a caring environment and rich experiences across preschool, primary and junior high school.",
+  "values": [
+    { "title": "Excellence", "text": "We ask for each child’s best and celebrate effort as well as achievement." },
+    { "title": "Integrity", "text": "Honesty and principle matter as much as results, in easy times and hard ones." },
+    { "title": "Care", "text": "Every child is a treasure, known by name and supported to grow." },
+    { "title": "Heritage", "text": "We are proud of our Ghanaian roots and open to the wider world." },
+    { "title": "Community", "text": "School, families and neighbours working together for our children." }
+  ],
+  "proprietorWelcome": null
+}

@@ -1,0 +1,85 @@
+{
+  "items": [
+    {
+      "slug": "preschool",
+      "name": "Preschool",
+      "kicker": "Early Childhood",
+      "tagline": "Building strong foundations through early childhood development.",
+      "summary": "Where GTIS began in 2006. Our preschool gives young children a warm, safe and stimulating start, building the habits, language and confidence that everything else rests on.",
+      "focus": [
+        {
+          "title": "Language & early literacy",
+          "text": "Stories, songs, sounds and letters that grow a love of words and confident speaking."
+        },
+        {
+          "title": "Number sense",
+          "text": "Counting, sorting, patterns and shapes explored through play and hands-on activity."
+        },
+        {
+          "title": "Social & emotional growth",
+          "text": "Sharing, taking turns, following routines and expressing feelings with care."
+        },
+        {
+          "title": "Creativity & movement",
+          "text": "Art, music, dance and outdoor play that build coordination and imagination."
+        }
+      ],
+      "highlight": "Each year our kindergarten graduates celebrate their move into basic school at the GTIS Graduation, Speech and Prize Giving Day.",
+      "photoKey": "preschool"
+    },
+    {
+      "slug": "primary",
+      "name": "Primary School",
+      "kicker": "Primary",
+      "tagline": "Developing knowledge, creativity, confidence and essential academic skills.",
+      "summary": "Our primary years turn early curiosity into solid skills. Pupils strengthen reading, writing and numeracy, discover science and the world around them, and grow in confidence through activities, presentations and teamwork.",
+      "focus": [
+        {
+          "title": "Core skills",
+          "text": "Strong reading, writing and mathematics as the base for every subject."
+        },
+        {
+          "title": "Discovery",
+          "text": "Science, the environment and our Ghanaian heritage explored with curiosity."
+        },
+        {
+          "title": "Expression",
+          "text": "Poetry, performance, art and cultural celebrations that build self-belief."
+        },
+        {
+          "title": "Character",
+          "text": "Responsibility, respect and integrity practised every day."
+        }
+      ],
+      "highlight": "Days such as Traditional Day, Fruit Day and Career Day bring classroom learning to life.",
+      "photoKey": "primary"
+    },
+    {
+      "slug": "junior-high",
+      "name": "Junior High School",
+      "kicker": "JHS",
+      "tagline": "Preparing students for academic progression and future opportunities.",
+      "summary": "Junior High School is where focus sharpens. Students deepen subject knowledge, prepare for the next stage of their education and begin to think seriously about the careers and communities they will shape.",
+      "focus": [
+        {
+          "title": "Academic focus",
+          "text": "Deeper subject study and steady preparation for progression to senior high school."
+        },
+        {
+          "title": "Thinking skills",
+          "text": "Reasoning, problem-solving and quiz competition that reward preparation."
+        },
+        {
+          "title": "Future readiness",
+          "text": "Career Day conversations that connect classroom learning to real work and real lives."
+        },
+        {
+          "title": "Leadership & service",
+          "text": "Responsibility within the school and involvement in community activities."
+        }
+      ],
+      "highlight": "Inter-school quizzes give our students the chance to test their knowledge against peers from other schools.",
+      "photoKey": "jhs"
+    }
+  ]
+}

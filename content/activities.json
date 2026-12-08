@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "key": "traditional-day",
+      "title": "Traditional Day",
+      "kicker": "Culture & heritage",
+      "text": "Pupils and staff celebrate Ghana’s rich cultural heritage in traditional dress, with music, dance, food and stories that connect children to their roots.",
+      "icon": "landmark",
+      "photoKey": "traditional-day"
+    },
+    {
+      "key": "career-day",
+      "title": "Career Day",
+      "kicker": "Future readiness",
+      "text": "Children dress as the professionals they dream of becoming and explore the world of work, turning ambition into conversation and conversation into purpose.",
+      "icon": "briefcase",
+      "photoKey": "career-day"
+    },
+    {
+      "key": "fruit-day",
+      "title": "Fruit Day",
+      "kicker": "Health & nutrition",
+      "text": "A colourful celebration of healthy eating, where children discover, share and learn about fruits and the value of good nutrition.",
+      "icon": "apple",
+      "photoKey": "fruit-day"
+    },
+    {
+      "key": "graduation",
+      "title": "Graduation",
+      "kicker": "Milestones",
+      "text": "Our Graduation, Speech and Prize Giving Day honours each class moving to its next stage, with awards, poetry and performances for proud families.",
+      "icon": "graduation-cap",
+      "photoKey": "graduation"
+    },
+    {
+      "key": "quizzes",
+      "title": "Inter-school Quizzes",
+      "kicker": "Academic competition",
+      "text": "Students sharpen their knowledge and teamwork by representing GTIS in quiz competitions against other schools.",
+      "icon": "trophy",
+      "photoKey": "quizzes"
+    },
+    {
+      "key": "community",
+      "title": "Community Awareness",
+      "kicker": "Service",
+      "text": "Through community awareness activities, pupils learn that education carries a responsibility to care for the people and places around them.",
+      "icon": "heart-handshake",
+      "photoKey": "community"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "_readme": "Set `src` to an approved, authentic GTIS photograph in /public/images (e.g. /images/graduation-2025.jpg) with a descriptive `alt`. While `src` is null the site shows a branded artwork panel, never a stock photo presented as GTIS.",
+  "logo": {
+    "src": "/images/gtis-logo-transparent.png",
+    "alt": "Golden Treasures International School crest: an eagle within a gold chain, with the motto Integrity & Excellence",
+    "width": 455,
+    "height": 439
+  },
+  "slots": {
+    "hero": {
+      "src": null,
+      "alt": "GTIS pupils in class",
+      "caption": "School life at GTIS"
+    },
+    "welcome": {
+      "src": null,
+      "alt": "Teacher reading with GTIS pupils",
+      "caption": "Learning together"
+    },
+    "preschool": {
+      "src": null,
+      "alt": "Preschool pupils at play",
+      "caption": "Preschool"
+    },
+    "primary": {
+      "src": null,
+      "alt": "Primary pupils in a lesson",
+      "caption": "Primary School"
+    },
+    "jhs": {
+      "src": null,
+      "alt": "Junior High students studying",
+      "caption": "Junior High School"
+    },
+    "traditional-day": {
+      "src": null,
+      "alt": "Pupils in traditional dress on Traditional Day",
+      "caption": "Traditional Day"
+    },
+    "career-day": {
+      "src": null,
+      "alt": "Pupils dressed as future professionals on Career Day",
+      "caption": "Career Day"
+    },
+    "fruit-day": {
+      "src": null,
+      "alt": "Pupils sharing fruit on Fruit Day",
+      "caption": "Fruit Day"
+    },
+    "graduation": {
+      "src": null,
+      "alt": "KG2 graduates at the GTIS graduation ceremony",
+      "caption": "Graduation"
+    },
+    "quizzes": {
+      "src": null,
+      "alt": "GTIS quiz team at an inter-school competition",
+      "caption": "Inter-school quiz"
+    },
+    "community": {
+      "src": null,
+      "alt": "Pupils at a community awareness activity",
+      "caption": "Community"
+    },
+    "campus": {
+      "src": null,
+      "alt": "The GTIS school building in Tema",
+      "caption": "Our school, Tema"
+    }
+  },
+  "gallery": [
+    {
+      "id": "g1",
+      "category": "Graduation",
+      "slot": "graduation"
+    },
+    {
+      "id": "g2",
+      "category": "Culture",
+      "slot": "traditional-day"
+    },
+    {
+      "id": "g3",
+      "category": "Events",
+      "slot": "career-day"
+    },
+    {
+      "id": "g4",
+      "category": "Events",
+      "slot": "fruit-day"
+    },
+    {
+      "id": "g5",
+      "category": "Classrooms",
+      "slot": "preschool"
+    },
+    {
+      "id": "g6",
+      "category": "Classrooms",
+      "slot": "primary"
+    },
+    {
+      "id": "g7",
+      "category": "Competitions",
+      "slot": "quizzes"
+    },
+    {
+      "id": "g8",
+      "category": "Community",
+      "slot": "community"
+    },
+    {
+      "id": "g9",
+      "category": "Classrooms",
+      "slot": "jhs"
+    },
+    {
+      "id": "g10",
+      "category": "Campus",
+      "slot": "campus"
+    }
+  ]
+}

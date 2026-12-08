@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   GTIS design tokens, taken from the official crest.
+   "navy-*" = crest blue scale · "gold-*" = crest yellow scale
+   ("ivory-*" = white / cool light greys). Names kept for component stability.
+   ========================================================================== */
+@theme {
+  --color-navy-950: #052f4f; /* deepest blue: footer bar, overlays */
+  --color-navy-900: #0866a3; /* primary blue for headings & surfaces (white text AA) */
+  --color-navy-800: #0a7abd; /* crest blue */
+  --color-navy-700: #2a8fd0;
+  --color-navy-600: #58a9de;
+  --color-navy-100: #e4f2fb;
+
+  --color-gold-200: #fff3c9;
+  --color-gold-300: #fde189;
+  --color-gold-400: #fbcb33; /* crest yellow */
+  --color-gold-500: #f2b90c;
+  --color-gold-600: #c99600;
+  --color-gold-700: #8a6300; /* yellow-family text on white (AA) */
+
+  --color-ivory-50: #ffffff;
+  --color-ivory-100: #f3f8fc;
+  --color-ivory-200: #e6eef5;
+
+  --color-teal-500: #3fae6a;
+  --color-teal-600: #23864c; /* green accent ("Visit") */
+  --color-teal-700: #1b6a3c;
+
+  --color-rose-600: #d6336c;
+
+  --color-ink: #1d2b3a;
+  --color-muted: #525f6d;
+
+  --font-display: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 1rem;
+  --shadow-soft: 0 1px 2px rgb(5 47 79 / 0.05), 0 10px 30px -14px rgb(5 47 79 / 0.25);
+  --shadow-lift: 0 2px 6px rgb(5 47 79 / 0.08), 0 28px 50px -22px rgb(5 47 79 / 0.45);
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-float-slow: float 11s ease-in-out infinite;
+  --animate-spin-slow: spin 40s linear infinite;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-16px); }
+  }
+}
+
+/* ------------------------------------------------------------------ base */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    background: #fff;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+    color: inherit;
+  }
+  p { text-wrap: pretty; }
+  ::selection { background: var(--color-gold-300); color: var(--color-navy-950); }
+
+  :focus-visible {
+    outline: 3px solid var(--color-gold-500);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+/* ------------------------------------------------------------------ components */
+@layer components {
+  .container-x {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+  }
+
+  /* Small coloured uppercase label (GIUC-style subtitle) */
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-gold-700);
+  }
+  .on-dark .eyebrow, .eyebrow.on-dark { color: var(--color-gold-300); }
+
+  /* Short accent rule under titles */
+  .accent-rule {
+    display: block;
+    width: 2.75rem;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--color-gold-400);
+  }
+
+  /* Brand stripe: crest blue + yellow */
+  .kente {
+    background-image: linear-gradient(90deg, var(--color-navy-800) 0 50%, var(--color-gold-400) 50% 100%);
+  }
+  /* Soft light on blue surfaces (replaces texture) */
+  .kente-weave {
+    background-image:
+      radial-gradient(40% 60% at 85% 15%, rgb(255 255 255 / 0.12), transparent 70%),
+      radial-gradient(35% 50% at 10% 95%, rgb(251 203 51 / 0.16), transparent 70%);
+  }
+  .grain::after { content: none; }
+
+  /* Decorative blurred bubbles (GIUC-style) */
+  .bubble {
+    position: absolute;
+    border-radius: 9999px;
+    pointer-events: none;
+    filter: blur(2px);
+    opacity: 0.75;
+  }
+
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 2px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.4s var(--ease-out-expo);
+  }
+  .link-underline:hover, .link-underline:focus-visible { background-size: 100% 2px; }
+
+  /* Small uppercase arrow link: "DISCOVER HOW WE LEARN >" */
+  .cta-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-navy-900);
+  }
+
+  .prose-gtis p { margin-block: 1.1em; line-height: 1.8; color: var(--color-muted); font-size: 1.0625rem; }
+  .prose-gtis p:first-child { margin-top: 0; }
+
+  .field {
+    width: 100%;
+    border-radius: 0.75rem;
+    border: 1px solid #c9d3dd;
+    background: white;
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    color: var(--color-ink);
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .field::placeholder { color: #8593a1; }
+  .field:hover { border-color: #9fb0bf; }
+  .field:focus { outline: none; border-color: var(--color-navy-800); box-shadow: 0 0 0 4px rgb(10 122 189 / 0.2); }
+  .field[aria-invalid="true"] { border-color: #b42318; }
+}
+
+/* ------------------------------------------------------------------ motion safety */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

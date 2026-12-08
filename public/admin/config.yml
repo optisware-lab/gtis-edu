@@ -1,0 +1,206 @@
+# Decap CMS configuration for the GTIS website.
+# Editors sign in at https://<your-domain>/admin. Every save creates a commit in
+# the repository, and the host (e.g. Vercel/Netlify) redeploys the site.
+# See README.md › "Content management" for setting up sign-in.
+
+backend:
+  name: github
+  repo: OWNER/REPO # <-- replace with the GitHub repository, e.g. gtis/gtis-website
+  branch: main
+  # base_url: https://your-oauth-proxy.example.com  # required when not hosting on Netlify
+
+# Uncomment to test the CMS locally with `npx decap-server` (no sign-in needed):
+# local_backend: true
+
+media_folder: public/images
+public_folder: /images
+site_url: https://www.gtischool.com
+display_url: https://www.gtischool.com
+publish_mode: simple
+
+collections:
+  - name: settings
+    label: Site settings
+    files:
+      - name: site
+        label: Contact details & announcement bar
+        file: content/site.json
+        format: json
+        fields:
+          - { name: name, label: School name, widget: string }
+          - { name: shortName, label: Short name, widget: string }
+          - { name: url, label: Website address, widget: string }
+          - { name: founded, label: Founding date, widget: string }
+          - { name: proprietor, label: Proprietor, widget: string }
+          - { name: description, label: SEO description, widget: text }
+          - name: announcement
+            label: Announcement bar
+            widget: object
+            fields:
+              - { name: enabled, label: Show announcement, widget: boolean }
+              - { name: label, label: Tag, widget: string }
+              - { name: text, label: Text, widget: string }
+              - { name: linkText, label: Link text, widget: string, required: false }
+              - { name: href, label: Link URL, widget: string, required: false }
+          - name: address
+            label: Address
+            widget: object
+            fields:
+              - { name: line1, label: Line 1, widget: string }
+              - { name: line2, label: Line 2, widget: string }
+              - { name: landmark, label: Landmark, widget: string }
+              - { name: locality, label: Town, widget: string }
+              - { name: region, label: Region, widget: string }
+              - { name: country, label: Country, widget: string }
+              - { name: countryCode, label: Country code, widget: string }
+          - name: phones
+            label: Telephone numbers
+            widget: list
+            fields:
+              - { name: display, label: As shown, widget: string }
+              - { name: tel, label: Dialling format (+233...), widget: string }
+          - { name: whatsapp, label: WhatsApp number (digits only, with 233), widget: string }
+          - { name: email, label: Email, widget: string }
+          - name: hours
+            label: Opening hours
+            widget: list
+            fields:
+              - { name: days, label: Days, widget: string }
+              - { name: time, label: Hours, widget: string }
+              - { name: schema, label: "Machine format (e.g. Mo-Fr 07:00-17:00)", widget: string, required: false }
+          - name: social
+            label: Social media
+            widget: object
+            fields:
+              - { name: facebook, label: Facebook URL, widget: string }
+              - { name: instagram, label: Instagram URL, widget: string }
+          - { name: mapQuery, label: Google Maps search text, widget: string }
+
+      - name: about
+        label: About page
+        file: content/about.json
+        format: json
+        fields:
+          - { name: vision, label: Vision, widget: text }
+          - { name: mission, label: Mission, widget: text }
+          - name: values
+            label: Values
+            widget: list
+            fields:
+              - { name: title, label: Value, widget: string }
+              - { name: text, label: Description, widget: text }
+          - name: proprietorWelcome
+            label: Proprietor's welcome (leave empty until approved)
+            widget: object
+            required: false
+            fields:
+              - { name: heading, label: Heading, widget: string }
+              - { name: paragraphs, label: Paragraphs, widget: list, field: { name: p, label: Paragraph, widget: text } }
+
+  - name: content
+    label: School content
+    files:
+      - name: news
+        label: News & events
+        file: content/news.json
+        format: json
+        fields:
+          - name: items
+            label: Items
+            widget: list
+            summary: "{{fields.date}} · {{fields.title}}"
+            fields:
+              - { name: slug, label: "URL slug (lowercase-with-dashes)", widget: string }
+              - { name: type, label: Type, widget: select, options: [news, event] }
+              - { name: title, label: Title, widget: string }
+              - { name: date, label: "Date (published, or event date)", widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+              - { name: time, label: Event time, widget: string, required: false }
+              - { name: venue, label: Event venue, widget: string, required: false }
+              - { name: category, label: Category, widget: string }
+              - { name: excerpt, label: Summary, widget: text }
+              - { name: body, label: Paragraphs, widget: list, field: { name: p, label: Paragraph, widget: text } }
+              - { name: photoKey, label: Photo slot, widget: string, required: false }
+              - name: source
+                label: External source (optional)
+                widget: object
+                required: false
+                fields:
+                  - { name: name, label: Publication, widget: string }
+                  - { name: url, label: URL, widget: string }
+                  - { name: author, label: Author, widget: string, required: false }
+
+      - name: departments
+        label: Academic departments
+        file: content/departments.json
+        format: json
+        fields:
+          - name: items
+            label: Departments
+            widget: list
+            fields:
+              - { name: slug, label: URL slug, widget: string }
+              - { name: name, label: Name, widget: string }
+              - { name: kicker, label: Short label, widget: string }
+              - { name: tagline, label: Tagline, widget: string }
+              - { name: summary, label: Summary, widget: text }
+              - name: focus
+                label: Areas of focus
+                widget: list
+                fields:
+                  - { name: title, label: Title, widget: string }
+                  - { name: text, label: Text, widget: text }
+              - { name: highlight, label: Highlight, widget: text }
+              - { name: photoKey, label: Photo slot, widget: string }
+
+      - name: testimonials
+        label: Testimonials
+        file: content/testimonials.json
+        format: json
+        fields:
+          - name: items
+            label: Testimonials (only approved ones are shown)
+            widget: list
+            fields:
+              - { name: quote, label: Quote, widget: text }
+              - { name: name, label: Name, widget: string }
+              - { name: role, label: "Role (e.g. Parent, Class of 2024)", widget: string }
+              - { name: approved, label: "Written permission received", widget: boolean, default: false }
+
+      - name: media
+        label: Photos & gallery
+        file: content/media.json
+        format: json
+        fields:
+          - name: logo
+            label: Official logo
+            widget: object
+            fields:
+              - { name: src, label: Logo file, widget: image, required: false }
+              - { name: alt, label: Alt text, widget: string }
+          - name: slots
+            label: Page photos
+            widget: object
+            fields:
+              - { name: hero, label: Homepage hero, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: welcome, label: Welcome section, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: preschool, label: Preschool, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: primary, label: Primary, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: jhs, label: Junior High, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: traditional-day, label: Traditional Day, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: career-day, label: Career Day, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: fruit-day, label: Fruit Day, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: graduation, label: Graduation, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: quizzes, label: Quizzes, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: community, label: Community, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: campus, label: Campus, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+          - name: gallery
+            label: Gallery
+            widget: list
+            summary: "{{fields.category}} · {{fields.caption}}"
+            fields:
+              - { name: id, label: Unique ID, widget: string }
+              - { name: category, label: Category, widget: string }
+              - { name: slot, label: "Artwork style if no photo (e.g. graduation)", widget: string }
+              - { name: src, label: Photo, widget: image, required: false }
+              - { name: alt, label: Alt text, widget: string, required: false }
+              - { name: caption, label: Caption, widget: string, required: false }

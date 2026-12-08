@@ -1,0 +1,59 @@
+{
+  "name": "Golden Treasures International School",
+  "shortName": "GTIS",
+  "motto": "Integrity & Excellence",
+  "url": "https://www.gtischool.com",
+  "founded": "2006-09-01",
+  "proprietor": "Mrs Rejoice Laweh",
+  "description": "Golden Treasures International School (GTIS) is a private preschool, primary and junior high school in Tema, Ghana, nurturing curious, confident learners since September 2006.",
+  "announcement": {
+    "enabled": true,
+    "label": "Admissions",
+    "text": "Enquiries are welcome for Preschool, Primary and Junior High School.",
+    "linkText": "Make an enquiry",
+    "href": "/admissions#enquiry"
+  },
+  "address": {
+    "line1": "No. I/F 49, Site 4",
+    "line2": "Community 1, Tema",
+    "landmark": "Near Our Lady of Mercy Catholic Church",
+    "locality": "Tema",
+    "region": "Greater Accra",
+    "country": "Ghana",
+    "countryCode": "GH"
+  },
+  "phones": [
+    {
+      "display": "+233 26 620 0616",
+      "tel": "+233266200616"
+    },
+    {
+      "display": "+233 30 393 7171",
+      "tel": "+233303937171"
+    }
+  ],
+  "whatsapp": "233266200616",
+  "email": "treasures.school@gmail.com",
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "7:00 AM – 5:00 PM",
+      "schema": "Mo-Fr 07:00-17:00"
+    },
+    {
+      "days": "Saturday",
+      "time": "8:00 AM – 1:00 PM",
+      "schema": "Sa 08:00-13:00"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed",
+      "schema": ""
+    }
+  ],
+  "social": {
+    "facebook": "https://www.facebook.com/GTISTema1/",
+    "instagram": "https://www.instagram.com/goldentreasuresint.school/"
+  },
+  "mapQuery": "Golden Treasures International School, Community 1, Tema, Ghana"
+}
