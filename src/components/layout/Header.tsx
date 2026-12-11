@@ -150,7 +150,7 @@ export function Header() {
               transition={{ duration: 0.7, ease: EASE }}
               className="relative hidden w-[38%] overflow-hidden bg-navy-950 lg:block"
             >
-              <Photo slot="campus" showCaption={false} sizes="40vw" className="absolute inset-0 h-full w-full opacity-70" />
+              <Photo slot="campus" showCaption={false} badge={false} sizes="40vw" className="absolute inset-0 h-full w-full opacity-70" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-12 text-white">
                 <p className="text-3xl font-light uppercase">

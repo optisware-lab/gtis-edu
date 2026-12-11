@@ -1,5 +1,5 @@
 {
-  "_readme": "Set `src` to an approved, authentic GTIS photograph in /public/images (e.g. /images/graduation-2025.jpg) with a descriptive `alt`. While `src` is null the site shows a branded artwork panel, never a stock photo presented as GTIS.",
+  "_readme": "Set `src` to an approved, authentic GTIS photograph in /public/images with a descriptive `alt`, and delete its `credit`. A slot with a `credit` is a freely licensed stand-in photo of another Ghanaian school: the site labels it \"Illustrative photo\" and lists it on /credits. While `src` is null the site shows a branded artwork panel.",
   "logo": {
     "src": "/images/gtis-logo-transparent.png",
     "alt": "Golden Treasures International School crest: an eagle within a gold chain, with the motto Integrity & Excellence",
@@ -8,64 +8,148 @@
   },
   "slots": {
     "hero": {
-      "src": null,
-      "alt": "GTIS pupils in class",
-      "caption": "School life at GTIS"
+      "src": "/images/illustrative/hero.webp",
+      "alt": "Pupils in school uniform studying together around a desk",
+      "caption": "School life",
+      "credit": {
+        "title": "The art of group study",
+        "author": "Kwameghana(Bright Kwame Ayisi)",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:The_art_of_group_study.jpg"
+      }
     },
     "welcome": {
-      "src": null,
-      "alt": "Teacher reading with GTIS pupils",
-      "caption": "Learning together"
+      "src": "/images/illustrative/welcome.webp",
+      "alt": "A teacher pointing to the board while pupils raise their hands",
+      "caption": "Learning together",
+      "credit": {
+        "title": "The art of teaching 02",
+        "author": "Kwameghana(Bright Kwame Ayisi)",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:The_art_of_teaching_02.jpg"
+      }
     },
     "preschool": {
-      "src": null,
-      "alt": "Preschool pupils at play",
-      "caption": "Preschool"
+      "src": "/images/illustrative/preschool.webp",
+      "alt": "Young pupils in green house shirts celebrating with a trophy",
+      "caption": "Preschool",
+      "credit": {
+        "title": "Inter-Houses Sports in Schools 03",
+        "author": "Hakamal",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Inter-Houses_Sports_in_Schools_03.jpg"
+      }
     },
     "primary": {
-      "src": null,
-      "alt": "Primary pupils in a lesson",
-      "caption": "Primary School"
+      "src": "/images/illustrative/primary.webp",
+      "alt": "Three pupils reading a book together in front of a blackboard",
+      "caption": "Primary School",
+      "credit": {
+        "title": "Students reading in a classroom",
+        "author": "Kwameghana(Bright Kwame Ayisi)",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Students_reading_in_a_classroom.jpg"
+      }
     },
     "jhs": {
-      "src": null,
-      "alt": "Junior High students studying",
-      "caption": "Junior High School"
+      "src": "/images/illustrative/jhs.webp",
+      "alt": "Students working together on a laptop in class",
+      "caption": "Junior High School",
+      "credit": {
+        "title": "Students using a computer laptop",
+        "author": "Kwameghana(Bright Kwame Ayisi)",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Students_using_a_computer_laptop.jpg"
+      }
     },
     "traditional-day": {
-      "src": null,
-      "alt": "Pupils in traditional dress on Traditional Day",
-      "caption": "Traditional Day"
+      "src": "/images/illustrative/traditional-day.webp",
+      "alt": "Two smiling children in kente and traditional headwraps",
+      "caption": "Traditional Day",
+      "credit": {
+        "title": "Happy Gift Bearers",
+        "author": "Kafuiday",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Happy_Gift_Bearers.jpg"
+      }
     },
     "career-day": {
-      "src": null,
-      "alt": "Pupils dressed as future professionals on Career Day",
-      "caption": "Career Day"
+      "src": "/images/illustrative/career-day.webp",
+      "alt": "A pupil writing a list on the classroom blackboard",
+      "caption": "Career Day",
+      "credit": {
+        "title": "Student writing on a blackboard 02",
+        "author": "Kwameghana(Bright Kwame Ayisi)",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Student_writing_on_a_blackboard_02.jpg"
+      }
     },
     "fruit-day": {
-      "src": null,
-      "alt": "Pupils sharing fruit on Fruit Day",
-      "caption": "Fruit Day"
+      "src": "/images/illustrative/fruit-day.webp",
+      "alt": "Pineapples and fresh fruit on display at a market in Accra",
+      "caption": "Fruit Day",
+      "credit": {
+        "title": "Fruits on display at the Adabraka market in Ghana",
+        "author": "Uprising Man",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fruits_on_display_at_the_Adabraka_market_in_Ghana.jpg"
+      }
     },
     "graduation": {
-      "src": null,
-      "alt": "KG2 graduates at the GTIS graduation ceremony",
-      "caption": "Graduation"
+      "src": "/images/illustrative/graduation.webp",
+      "alt": "Two smiling pupils in striped school uniforms",
+      "caption": "Celebrating success",
+      "credit": {
+        "title": "A group of students",
+        "author": "Kwameghana(Bright Kwame Ayisi)",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:A_group_of_students.jpg"
+      }
     },
     "quizzes": {
-      "src": null,
-      "alt": "GTIS quiz team at an inter-school competition",
-      "caption": "Inter-school quiz"
+      "src": "/images/illustrative/quizzes.webp",
+      "alt": "A young contestant speaking at a microphone during a spelling bee",
+      "caption": "Inter-school competitions",
+      "credit": {
+        "title": "2020 Ghana Spelling Bee Grand Finale 15",
+        "author": "U.S. Embassy Ghana",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Ghana_Spelling_Bee_Grand_Finale_15.jpg"
+      }
     },
     "community": {
-      "src": null,
-      "alt": "Pupils at a community awareness activity",
-      "caption": "Community"
+      "src": "/images/illustrative/community.webp",
+      "alt": "Children in traditional dress performing a dance at a school ceremony",
+      "caption": "Community",
+      "credit": {
+        "title": "A&B Schools opening ceremony children B002",
+        "author": "Official photographer of USAID Africa/Ghana",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "source": "https://commons.wikimedia.org/wiki/File:A%26B_Schools_opening_ceremony_children_B002.jpg"
+      }
     },
     "campus": {
-      "src": null,
-      "alt": "The GTIS school building in Tema",
-      "caption": "Our school, Tema"
+      "src": "/images/illustrative/campus.webp",
+      "alt": "Pupils playing ampe on a grassy school compound",
+      "caption": "School grounds",
+      "credit": {
+        "title": "Students playing ampe 03",
+        "author": "Kwameghana(Bright Kwame Ayisi)",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Students_playing_ampe_03.jpg"
+      }
     }
   },
   "gallery": [

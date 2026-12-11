@@ -49,6 +49,10 @@ type PhotoProps = {
   src?: string | null;
   alt?: string;
   caption?: string;
+  /** Show the "Illustrative photo" label on stand-in photos (off for tiny or round crops). */
+  badge?: boolean;
+  /** Override whether the photo is an illustrative stand-in (gallery items pass this). */
+  illustrative?: boolean;
 };
 
 /**
@@ -65,16 +69,20 @@ export function Photo({
   src,
   alt,
   caption,
+  badge = true,
+  illustrative,
 }: PhotoProps) {
   const s = getSlot(slot);
   const imgSrc = src !== undefined ? src : s.src;
   const imgAlt = alt ?? s.alt;
   const label = caption ?? s.caption;
+  const isStandIn = illustrative ?? (src === undefined && Boolean(s.credit));
 
   if (imgSrc) {
     return (
       <div className={`relative overflow-hidden bg-navy-100 ${className}`}>
         <Image src={imgSrc} alt={imgAlt} fill sizes={sizes} priority={priority} quality={80} className="object-cover" />
+        {isStandIn && badge && <IllustrativeBadge />}
       </div>
     );
   }
@@ -101,6 +109,15 @@ export function Photo({
         </div>
       )}
     </div>
+  );
+}
+
+/** Marks a freely licensed stand-in photo so it is never mistaken for GTIS pupils. */
+export function IllustrativeBadge({ className = "left-3 top-3" }: { className?: string }) {
+  return (
+    <span className={`pointer-events-none absolute z-10 rounded-full bg-black/55 px-2.5 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.08em] text-white backdrop-blur-sm ${className}`}>
+      Illustrative photo
+    </span>
   );
 }
 

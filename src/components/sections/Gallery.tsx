@@ -5,7 +5,15 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Expand, X } from "lucide-react";
 import { Photo } from "@/components/ui/Photo";
 
-export type GalleryEntry = { id: string; category: string; slotKey: string; src: string | null; alt: string; caption: string };
+export type GalleryEntry = {
+  id: string;
+  category: string;
+  slotKey: string;
+  src: string | null;
+  alt: string;
+  caption: string;
+  illustrative?: boolean;
+};
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 const ratios = ["aspect-[4/5]", "aspect-[4/3]", "aspect-square", "aspect-[3/4]", "aspect-[4/3]", "aspect-[5/4]"];
@@ -117,6 +125,7 @@ export function Gallery({ items }: { items: GalleryEntry[] }) {
                     src={item.src}
                     alt={item.alt}
                     caption={item.caption}
+                    illustrative={item.illustrative}
                     showCaption={false}
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                     className="absolute inset-0 h-full w-full transition-transform duration-[1.2s] ease-[var(--ease-out-expo)] group-hover:scale-[1.05]"
@@ -176,6 +185,7 @@ export function Gallery({ items }: { items: GalleryEntry[] }) {
                       src={current.src}
                       alt={current.alt}
                       caption={current.caption}
+                      illustrative={current.illustrative}
                       sizes="100vw"
                       className="absolute inset-0 h-full w-full"
                     />

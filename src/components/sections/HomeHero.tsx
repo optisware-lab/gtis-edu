@@ -6,6 +6,7 @@ import { useRef } from "react";
 import { ChevronDown } from "lucide-react";
 import { ButtonLink } from "@/components/ui/Button";
 import { getSlot, logo } from "@/lib/content";
+import { IllustrativeBadge } from "@/components/ui/Photo";
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 
@@ -32,7 +33,7 @@ export function HomeHero() {
         {hero.src ? (
           <>
             <Image src={hero.src} alt="" fill priority sizes="100vw" quality={80} className="object-cover" />
-            <div className="absolute inset-0 bg-black/35" />
+            <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,47,79,0.55)_0%,rgba(5,47,79,0.45)_50%,rgba(5,47,79,0.8)_100%)]" />
           </>
         ) : (
           <div className="absolute inset-0 bg-[radial-gradient(70%_80%_at_50%_10%,#1a8fd6_0%,#0866a3_45%,#052f4f_100%)]">
@@ -82,6 +83,8 @@ export function HomeHero() {
           </ButtonLink>
         </motion.div>
       </motion.div>
+
+      {hero.src && hero.credit && <IllustrativeBadge className="bottom-6 left-4 sm:left-6" />}
 
       <a
         href="#intro"

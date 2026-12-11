@@ -44,7 +44,21 @@ export type Activity = {
   photoKey: string;
 };
 
-export type MediaSlot = { src: string | null; alt: string; caption: string; width?: number; height?: number };
+/**
+ * Set on a slot whose photo is a freely licensed stand-in (not a GTIS
+ * photograph). The site labels such photos "Illustrative photo" and lists them
+ * on /credits. Remove the credit when a real GTIS photo replaces it.
+ */
+export type PhotoCredit = { title: string; author: string; license: string; licenseUrl?: string | null; source: string };
+
+export type MediaSlot = {
+  src: string | null;
+  alt: string;
+  caption: string;
+  width?: number;
+  height?: number;
+  credit?: PhotoCredit | null;
+};
 
 export type GalleryItem = { id: string; category: string; slot: string; src?: string | null; alt?: string; caption?: string };
 
@@ -74,7 +88,17 @@ const media = mediaJson as {
 export const logo = media.logo;
 
 export function getSlot(key: string): MediaSlot {
-  return media.slots[key] ?? { src: null, alt: "", caption: "" };
+  const slot = media.slots[key] ?? { src: null, alt: "", caption: "" };
+  // The CMS can save an emptied credit as {}: only a credit with a source counts.
+  return slot.credit?.source ? slot : { ...slot, credit: null };
+}
+
+/** Illustrative stand-in photos currently in use, for the credits page. */
+export function getPhotoCredits() {
+  return Object.keys(media.slots)
+    .map((key) => [key, getSlot(key)] as const)
+    .filter(([, s]) => s.src && s.credit)
+    .map(([key, s]) => ({ key, src: s.src as string, caption: s.caption, credit: s.credit as PhotoCredit }));
 }
 
 export function getGallery() {
@@ -87,6 +111,7 @@ export function getGallery() {
       src: g.src ?? slot.src,
       alt: g.alt ?? slot.alt,
       caption: g.caption ?? slot.caption,
+      illustrative: !g.src && Boolean(slot.credit),
     };
   });
 }

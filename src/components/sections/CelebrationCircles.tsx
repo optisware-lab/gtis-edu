@@ -39,7 +39,7 @@ export function CelebrationCircles() {
           <Reveal as="li" key={a.key} delay={(i % 3) * 0.1} className={`xl:absolute ${pos[i]}`}>
             <Link href={`/student-life#${a.key}`} className="group relative block text-center">
               <span className="relative mx-auto block aspect-square w-full overflow-hidden rounded-full shadow-lift ring-4 ring-white transition duration-500 group-hover:scale-[1.04]">
-                <Photo slot={a.photoKey} showCaption={false} sizes="(min-width: 1024px) 16rem, 45vw" className="h-full w-full" />
+                <Photo slot={a.photoKey} showCaption={false} badge={false} sizes="(min-width: 1024px) 16rem, 45vw" className="h-full w-full" />
               </span>
               <span className="mt-3 block text-sm font-bold uppercase tracking-[0.08em] text-navy-900 xl:sr-only">{a.title}</span>
               <span className="pointer-events-none absolute inset-0 hidden place-items-center rounded-full bg-navy-950/60 text-center text-sm font-extrabold uppercase text-white opacity-0 transition group-hover:opacity-100 xl:grid">
