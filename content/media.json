@@ -1,5 +1,5 @@
 {
-  "_readme": "Set `src` to an approved, authentic GTIS photograph in /public/images with a descriptive `alt`, and delete its `credit`. A slot with a `credit` is a freely licensed stand-in photo of another Ghanaian school: the site labels it \"Illustrative photo\" and lists it on /credits. While `src` is null the site shows a branded artwork panel.",
+  "_readme": "Photos in /images/gtis are the school's own. A slot with a `credit` is a freely licensed stand-in photo of another Ghanaian school: the site labels it \"Illustrative photo\" and lists it on /credits. To replace one, set `src` to a GTIS photo, update `alt` and delete `credit`. While `src` is null the site shows a branded artwork panel.",
   "logo": {
     "src": "/images/gtis-logo-transparent.png",
     "alt": "Golden Treasures International School crest: an eagle within a gold chain, with the motto Integrity & Excellence",
@@ -8,64 +8,39 @@
   },
   "slots": {
     "hero": {
-      "src": "/images/illustrative/hero.webp",
-      "alt": "Pupils in school uniform studying together around a desk",
-      "caption": "School life",
-      "credit": {
-        "title": "The art of group study",
-        "author": "Kwameghana(Bright Kwame Ayisi)",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source": "https://commons.wikimedia.org/wiki/File:The_art_of_group_study.jpg"
-      }
+      "src": "/images/gtis/excursion-joy.webp",
+      "alt": "GTIS pupils in their colourful school polos cheering with a teacher on a school excursion",
+      "caption": "Joy at GTIS",
+      "width": 1080,
+      "height": 810
     },
     "welcome": {
-      "src": "/images/illustrative/welcome.webp",
-      "alt": "A teacher pointing to the board while pupils raise their hands",
+      "src": "/images/gtis/excursion-storytime.webp",
+      "alt": "A GTIS teacher sitting on the grass sharing a story with smiling pupils",
       "caption": "Learning together",
-      "credit": {
-        "title": "The art of teaching 02",
-        "author": "Kwameghana(Bright Kwame Ayisi)",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source": "https://commons.wikimedia.org/wiki/File:The_art_of_teaching_02.jpg"
-      }
+      "width": 1080,
+      "height": 810
     },
     "preschool": {
-      "src": "/images/illustrative/preschool.webp",
-      "alt": "Young pupils in green house shirts celebrating with a trophy",
+      "src": "/images/gtis/preschool-class.webp",
+      "alt": "Smiling GTIS preschool pupils in orange uniforms at a table of colourful counting beads",
       "caption": "Preschool",
-      "credit": {
-        "title": "Inter-Houses Sports in Schools 03",
-        "author": "Hakamal",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source": "https://commons.wikimedia.org/wiki/File:Inter-Houses_Sports_in_Schools_03.jpg"
-      }
+      "width": 1149,
+      "height": 788
     },
     "primary": {
-      "src": "/images/illustrative/primary.webp",
-      "alt": "Three pupils reading a book together in front of a blackboard",
+      "src": "/images/gtis/primary-pupils.webp",
+      "alt": "Four smiling GTIS primary pupils in their orange and cream school uniforms",
       "caption": "Primary School",
-      "credit": {
-        "title": "Students reading in a classroom",
-        "author": "Kwameghana(Bright Kwame Ayisi)",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source": "https://commons.wikimedia.org/wiki/File:Students_reading_in_a_classroom.jpg"
-      }
+      "width": 2000,
+      "height": 1500
     },
     "jhs": {
-      "src": "/images/illustrative/jhs.webp",
-      "alt": "Students working together on a laptop in class",
+      "src": "/images/gtis/jhs-friends.webp",
+      "alt": "Five GTIS Junior High students sitting together and smiling on an excursion",
       "caption": "Junior High School",
-      "credit": {
-        "title": "Students using a computer laptop",
-        "author": "Kwameghana(Bright Kwame Ayisi)",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source": "https://commons.wikimedia.org/wiki/File:Students_using_a_computer_laptop.jpg"
-      }
+      "width": 1080,
+      "height": 810
     },
     "traditional-day": {
       "src": "/images/illustrative/traditional-day.webp",
@@ -140,68 +115,175 @@
       }
     },
     "campus": {
-      "src": "/images/illustrative/campus.webp",
-      "alt": "Pupils playing ampe on a grassy school compound",
-      "caption": "School grounds",
-      "credit": {
-        "title": "Students playing ampe 03",
-        "author": "Kwameghana(Bright Kwame Ayisi)",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source": "https://commons.wikimedia.org/wiki/File:Students_playing_ampe_03.jpg"
-      }
+      "src": "/images/gtis/gtis-family.webp",
+      "alt": "A large group of GTIS pupils and teachers in school polos on an educational trip",
+      "caption": "The GTIS family",
+      "width": 1280,
+      "height": 958
+    },
+    "excursion": {
+      "src": "/images/gtis/excursion-rope-bridge.webp",
+      "alt": "GTIS pupils crossing a rope bridge together on an educational excursion",
+      "caption": "Educational excursions",
+      "width": 1280,
+      "height": 958
+    },
+    "adventure": {
+      "src": "/images/gtis/adventure-climbing.webp",
+      "alt": "A GTIS pupil climbing a rope frame in the playground while a friend watches",
+      "caption": "Adventure & play",
+      "width": 958,
+      "height": 1280
+    },
+    "care": {
+      "src": "/images/gtis/preschool-rope-walk.webp",
+      "alt": "GTIS teachers guiding young pupils across a colourful rope walk",
+      "caption": "Teachers who care",
+      "width": 958,
+      "height": 1280
+    },
+    "zipline": {
+      "src": "/images/gtis/adventure-zipline.webp",
+      "alt": "A GTIS pupil riding a zipline across a sandy playground",
+      "caption": "Fearless fun",
+      "width": 958,
+      "height": 1280
+    },
+    "trip-bus": {
+      "src": "/images/gtis/excursion-bus.webp",
+      "alt": "GTIS pupils lining up to board the coach for a school trip",
+      "caption": "Off on a field trip",
+      "width": 1080,
+      "height": 810
+    },
+    "trip-friends": {
+      "src": "/images/gtis/excursion-friends.webp",
+      "alt": "GTIS pupils gathered around a teacher under a tree on an excursion",
+      "caption": "Friends for life",
+      "width": 1080,
+      "height": 810
+    },
+    "canopy": {
+      "src": "/images/gtis/excursion-canopy-walk.webp",
+      "alt": "GTIS teachers and pupils arriving at a canopy walkway on a nature trip",
+      "caption": "Into nature",
+      "width": 1080,
+      "height": 810
+    },
+    "fun-day": {
+      "src": "/images/gtis/fun-day.webp",
+      "alt": "GTIS students in caps and sunglasses enjoying a dress-up fun day at school",
+      "caption": "Fun days",
+      "width": 2000,
+      "height": 1500
+    },
+    "fun-day-2": {
+      "src": "/images/gtis/fun-day-portrait.webp",
+      "alt": "GTIS pupils in colourful caps and shades on a school fun day",
+      "caption": "Fun days",
+      "width": 1500,
+      "height": 2000
+    },
+    "kg-class": {
+      "src": "/images/gtis/kg-class-teacher.webp",
+      "alt": "A GTIS kindergarten class in orange uniforms seated around their teacher",
+      "caption": "Our kindergarten family",
+      "width": 750,
+      "height": 492
+    },
+    "ict": {
+      "src": "/images/gtis/ict-books.webp",
+      "alt": "Two GTIS pupils proudly holding up their ICT textbooks",
+      "caption": "Proud learners",
+      "width": 750,
+      "height": 500
     }
   },
   "gallery": [
     {
       "id": "g1",
-      "category": "Graduation",
-      "slot": "graduation"
+      "category": "Excursions",
+      "slot": "hero"
     },
     {
       "id": "g2",
-      "category": "Culture",
-      "slot": "traditional-day"
+      "category": "Excursions",
+      "slot": "excursion"
     },
     {
       "id": "g3",
-      "category": "Events",
-      "slot": "career-day"
+      "category": "Preschool",
+      "slot": "care"
     },
     {
       "id": "g4",
-      "category": "Events",
-      "slot": "fruit-day"
+      "category": "Preschool",
+      "slot": "preschool"
     },
     {
       "id": "g5",
       "category": "Classrooms",
-      "slot": "preschool"
-    },
-    {
-      "id": "g6",
-      "category": "Classrooms",
       "slot": "primary"
     },
     {
+      "id": "g6",
+      "category": "Fun days",
+      "slot": "fun-day"
+    },
+    {
       "id": "g7",
-      "category": "Competitions",
-      "slot": "quizzes"
+      "category": "Play",
+      "slot": "adventure"
     },
     {
       "id": "g8",
-      "category": "Community",
-      "slot": "community"
-    },
-    {
-      "id": "g9",
-      "category": "Classrooms",
+      "category": "Friendships",
       "slot": "jhs"
     },
     {
+      "id": "g9",
+      "category": "Excursions",
+      "slot": "welcome"
+    },
+    {
       "id": "g10",
-      "category": "Campus",
+      "category": "Preschool",
+      "slot": "kg-class"
+    },
+    {
+      "id": "g11",
+      "category": "Play",
+      "slot": "zipline"
+    },
+    {
+      "id": "g12",
+      "category": "Excursions",
+      "slot": "trip-bus"
+    },
+    {
+      "id": "g13",
+      "category": "Fun days",
+      "slot": "fun-day-2"
+    },
+    {
+      "id": "g14",
+      "category": "Excursions",
       "slot": "campus"
+    },
+    {
+      "id": "g15",
+      "category": "Classrooms",
+      "slot": "ict"
+    },
+    {
+      "id": "g16",
+      "category": "Friendships",
+      "slot": "trip-friends"
+    },
+    {
+      "id": "g17",
+      "category": "Excursions",
+      "slot": "canopy"
     }
   ]
 }

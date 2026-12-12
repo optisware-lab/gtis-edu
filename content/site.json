@@ -3,8 +3,8 @@
   "shortName": "GTIS",
   "motto": "Integrity & Excellence",
   "url": "https://www.gtischool.com",
-  "founded": "2006-09-01",
-  "proprietor": "Mrs Rejoice Laweh",
+  "founded": "2006-09-18",
+  "proprietor": "Mrs Rejoice Lawer",
   "description": "Golden Treasures International School (GTIS) is a private preschool, primary and junior high school in Tema, Ghana, nurturing curious, confident learners since September 2006.",
   "announcement": {
     "enabled": true,
@@ -55,5 +55,6 @@
     "facebook": "https://www.facebook.com/GTISTema1/",
     "instagram": "https://www.instagram.com/goldentreasuresint.school/"
   },
-  "mapQuery": "Golden Treasures International School, Community 1, Tema, Ghana"
+  "mapQuery": "Golden Treasures International School, Community 1, Tema, Ghana",
+  "slogan": "Home away from home"
 }

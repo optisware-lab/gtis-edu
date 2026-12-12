@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "key": "excursions",
+      "title": "Educational Excursions",
+      "kicker": "Learning beyond the classroom",
+      "text": "Field trips take pupils out of the classroom to explore, ask questions and see their lessons come to life, with their teachers right beside them.",
+      "icon": "bus",
+      "photoKey": "excursion"
+    },
+    {
+      "key": "adventure",
+      "title": "Adventure & Play",
+      "kicker": "Confidence & teamwork",
+      "text": "Rope walks, climbing frames and ziplines help children test their courage, cheer each other on and discover what they can do together.",
+      "icon": "mountain",
+      "photoKey": "adventure"
+    },
+    {
+      "key": "fun-days",
+      "title": "Fun Days",
+      "kicker": "Joy & belonging",
+      "text": "Dress-up fun days give pupils and teachers a chance to laugh, relax and celebrate being part of the GTIS family.",
+      "icon": "party-popper",
+      "photoKey": "fun-day"
+    },
+    {
       "key": "traditional-day",
       "title": "Traditional Day",
       "kicker": "Culture & heritage",

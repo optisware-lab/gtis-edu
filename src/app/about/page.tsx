@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "About Us",
   description:
-    "The story of Golden Treasures International School, Tema: founded in September 2006 by Mrs Rejoice Laweh, growing from early childhood education to primary and junior high school.",
+    "The story of Golden Treasures International School, Tema: founded in September 2006 by Mrs Rejoice Lawer, growing from early childhood education to primary and junior high school.",
   path: "/about",
 });
 
@@ -64,8 +64,8 @@ export default function AboutPage() {
           </div>
           <Reveal className="prose-gtis lg:col-span-7" delay={0.1}>
             <p>
-              Golden Treasures International School was founded in September 2006 by its Proprietor, Mrs Rejoice Lawer
-              (Laweh). The school began with a focus on early childhood development, giving the youngest children of
+              Golden Treasures International School was founded on 18 September 2006 by its Proprietor, Mrs Rejoice Lawer, inspired by Isaiah 45:3 and a
+              desire to nurture children to meet the challenges of modern living. The school began with a focus on early childhood development, giving the youngest children of
               Tema a safe, warm and stimulating place to begin learning.
             </p>
             <p>
@@ -76,6 +76,11 @@ export default function AboutPage() {
             <p>
               Located at Site 4, Community 1, near Our Lady of Mercy Catholic Church, the school is part of the life of
               its neighbourhood, from cultural celebrations such as Traditional Day to community awareness activities.
+            </p>
+            <p>
+              GTIS is registered with the Ghana Education Service. Its preschool curriculum blends the Ghana Education
+              Service kindergarten programme with American early childhood approaches to Montessori standards, and its
+              slogan sums up how families feel about it: “{site.slogan}”.
             </p>
           </Reveal>
         </div>
@@ -172,7 +177,7 @@ export default function AboutPage() {
                 <p className="text-sm font-semibold uppercase tracking-[0.18em] text-gold-700">At the 2025 graduation</p>
                 <div className="prose-gtis mt-5">
                   <p className="!text-navy-900 font-display !text-[1.45rem] !leading-snug">
-                    Speaking at the school’s 16th Graduation, Speech and Prize Giving Day, Mrs Laweh encouraged parents to
+                    Speaking at the school’s 16th Graduation, Speech and Prize Giving Day, Mrs Lawer encouraged parents to
                     take a closer interest in every part of their children’s lives, from homework and friendships to the
                     everyday questions children ask.
                   </p>

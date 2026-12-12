@@ -3,8 +3,9 @@ import { CalendarDays, Check } from "lucide-react";
 import { HomeHero } from "@/components/sections/HomeHero";
 import { DepartmentCards } from "@/components/sections/DepartmentCards";
 import { ValuesSlider, type ValueSlide } from "@/components/sections/ValuesSlider";
-import { LearnCarousel } from "@/components/sections/LearnCarousel";
-import { CelebrationCircles } from "@/components/sections/CelebrationCircles";
+import { LearnCarousel, type LearnSlide } from "@/components/sections/LearnCarousel";
+import { CelebrationCircles, type CircleItem } from "@/components/sections/CelebrationCircles";
+import { MomentsSection } from "@/components/sections/MomentsSection";
 import { NewsCard } from "@/components/sections/NewsCard";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { AdmissionsCTA } from "@/components/sections/AdmissionsCTA";
@@ -12,7 +13,7 @@ import { Counter } from "@/components/ui/Counter";
 import { Reveal } from "@/components/ui/Reveal";
 import { Em } from "@/components/ui/SectionHeading";
 import { FacebookIcon } from "@/components/ui/icons";
-import { activities, formatDate, getNews, getUpcomingEvents, site, yearsSinceFounding } from "@/lib/content";
+import { formatDate, getNews, getUpcomingEvents, site, yearsSinceFounding } from "@/lib/content";
 
 // Rebuild daily so "upcoming events" and the years counter stay current.
 export const revalidate = 86400;
@@ -22,23 +23,40 @@ const values: ValueSlide[] = [
     title: "Integrity",
     subtitle: "Honesty & principle",
     text: "We teach children to do what is right, in easy times and hard ones: to be truthful, fair and responsible, and to be proud of who they are and where they come from.",
-    slot: "traditional-day",
+    slot: "kg-class",
     color: "#0a7abd",
   },
   {
     title: "Excellence",
     subtitle: "Effort & achievement",
     text: "We ask for each child’s best and celebrate it, in the classroom, on stage, in competition and at graduation, so that hard work becomes a habit for life.",
-    slot: "graduation",
+    slot: "ict",
     color: "#c99600",
   },
   {
     title: "Care",
     subtitle: "Every child a treasure",
     text: "Each pupil is known, encouraged and supported to grow, in partnership with parents who stay closely involved in their children’s lives.",
-    slot: "preschool",
+    slot: "care",
     color: "#23864c",
   },
+];
+
+const learnSlides: LearnSlide[] = [
+  { slot: "excursion", title: "Educational excursions", kicker: "Learning beyond the classroom" },
+  { slot: "care", title: "Adventure, hand in hand", kicker: "Confidence & teamwork" },
+  { slot: "trip-bus", title: "Off on a field trip", kicker: "Excursions" },
+  { slot: "fun-day", title: "Fun days", kicker: "Joy & belonging" },
+  { slot: "ict", title: "Proud learners", kicker: "In the classroom" },
+];
+
+const circles: CircleItem[] = [
+  { key: "excursions", title: "Excursions", slot: "excursion", href: "/student-life#excursions" },
+  { key: "storytime", title: "Learning together", slot: "welcome", href: "/about" },
+  { key: "fun-days", title: "Fun days", slot: "fun-day", href: "/student-life#fun-days" },
+  { key: "preschool", title: "Preschool", slot: "preschool", href: "/academics/preschool" },
+  { key: "friendships", title: "Friendships", slot: "jhs", href: "/academics/junior-high" },
+  { key: "adventure", title: "Adventure & play", slot: "adventure", href: "/student-life#adventure" },
 ];
 
 export default function HomePage() {
@@ -97,7 +115,7 @@ export default function HomePage() {
       <section aria-labelledby="learn-heading" className="py-24 sm:py-28">
         <div className="container-x grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-7">
-            <LearnCarousel slides={activities.map((a) => ({ slot: a.photoKey, title: a.title, kicker: a.kicker }))} />
+            <LearnCarousel slides={learnSlides} />
           </Reveal>
           <Reveal className="lg:col-span-5" delay={0.1}>
             <h2 id="learn-heading" className="text-[clamp(1.9rem,4.2vw,3rem)] font-extrabold uppercase leading-[1.05] tracking-tight text-navy-900">
@@ -105,8 +123,9 @@ export default function HomePage() {
             </h2>
             <span className="accent-rule mt-5" aria-hidden="true" />
             <p className="mt-6 text-[1.05rem] leading-relaxed text-muted">
-              Lessons come alive through experience. Traditional Day, Career Day, Fruit Day, inter-school quizzes and
-              community activities give children real reasons to read, speak, create, compete and care.
+              Lessons come alive through experience. Excursions, adventure play and fun days sit alongside Traditional
+              Day, Career Day, Fruit Day and inter-school quizzes, giving children real reasons to explore, speak,
+              create, compete and care.
             </p>
             <Link href="/academics" className="cta-link mt-7 text-gold-700 hover:text-navy-900">
               Discover how we learn <span aria-hidden="true">›</span>
@@ -118,7 +137,7 @@ export default function HomePage() {
       {/* Celebrations */}
       <section aria-labelledby="celebrate-heading" className="relative overflow-hidden bg-ivory-100 py-24 sm:py-28">
         <div className="container-x">
-          <CelebrationCircles />
+          <CelebrationCircles items={circles} />
         </div>
       </section>
 
@@ -155,6 +174,8 @@ export default function HomePage() {
           </dl>
         </div>
       </section>
+
+      <MomentsSection />
 
       {/* News & events */}
       <section aria-labelledby="news-heading" className="py-24 sm:py-28">

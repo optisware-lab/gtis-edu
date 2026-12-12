@@ -23,7 +23,7 @@ export function schoolJsonLd() {
     image: `${siteUrl}/opengraph-image`,
     description: site.description,
     foundingDate: "2006-09",
-    founder: { "@type": "Person", name: "Rejoice Laweh" },
+    founder: { "@type": "Person", name: "Rejoice Lawer" },
     email: site.email,
     telephone: site.phones.map((p) => p.tel),
     address: {

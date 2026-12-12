@@ -46,10 +46,15 @@
   --animate-float: float 7s ease-in-out infinite;
   --animate-float-slow: float 11s ease-in-out infinite;
   --animate-spin-slow: spin 40s linear infinite;
+  --animate-kenburns: kenburns 22s var(--ease-out-expo) forwards;
 
   @keyframes marquee {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }
+  }
+  @keyframes kenburns {
+    from { transform: scale(1.14); }
+    to { transform: scale(1); }
   }
   @keyframes float {
     0%, 100% { transform: translateY(0); }

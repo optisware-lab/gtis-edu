@@ -21,8 +21,8 @@ The site only states facts from the sources below. Nothing about accreditation, 
 | # | Item | Where it goes | Current state |
 | --- | --- | --- | --- |
 | 1 | **Vector logo** (SVG or larger PNG) for sharper print and large screens | `content/media.json` → `logo.src` | Official crest in use (455×439 PNG, background removed) |
-| 2 | **Authentic photographs** with parental consent: classrooms, teachers, Traditional Day, Career Day, Fruit Day, graduation, quizzes, community, building | `public/images/` + `content/media.json` | Freely licensed stand-in photos of other Ghanaian schools (Wikimedia Commons), labelled "Illustrative photo" and credited on `/credits`. Replace each and delete its `credit`. |
-| 3 | **Approval of vision, mission and values** | `content/about.json`; homepage values slider in `src/app/page.tsx` | Draft copy written from verified themes. Integrity and Excellence come from the motto; "Care" is a draft. **Must be approved or replaced.** |
+| 2 | **Photos still missing**: Traditional Day, Career Day, Fruit Day, graduation, quizzes, community, the school building. **Confirm parental consent** for the 17 school photos now in `public/images/gtis/` | `public/images/` + `content/media.json` | The homepage, departments and gallery use the school's own photos. The six activity rows above still use labelled stand-ins credited on `/credits` |
+| 3 | **Approval of values** (vision and mission now from the official brochure; founder spelling Lawer confirmed) | `content/about.json`; homepage values slider in `src/app/page.tsx` | Draft copy written from verified themes. Integrity and Excellence come from the motto; "Care" is a draft. **Must be approved or replaced.** |
 | 4 | **Proprietor's welcome message** (approved text) | `content/about.json` → `proprietorWelcome` | Shows her remarks as reported by GNA, with attribution |
 | 5 | **Testimonials** with written permission | `content/testimonials.json` (`approved: true`) | Shows a "share your story" invitation |
 | 6 | Curriculum and subjects per department | `content/departments.json` | Visitors are asked to contact admissions |

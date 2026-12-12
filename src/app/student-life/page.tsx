@@ -11,14 +11,14 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Student Life: Events, Culture & Activities",
   description:
-    "Traditional Day, Career Day, Fruit Day, graduation, inter-school quizzes and community activities at Golden Treasures International School, Tema.",
+    "Excursions, adventure play, fun days, Traditional Day, Career Day, Fruit Day, graduation and inter-school quizzes at Golden Treasures International School, Tema.",
   path: "/student-life",
 });
 
 const pillars = [
-  { title: "Cultural celebrations", text: "Pride in Ghanaian heritage through dress, music, dance, food and stories.", keys: ["traditional-day"] },
-  { title: "Learning experiences", text: "Themed days that link classroom topics to the real world.", keys: ["career-day", "fruit-day"] },
-  { title: "Competitions", text: "Quizzes that reward preparation, teamwork and quick thinking.", keys: ["quizzes"] },
+  { title: "Excursions & adventure", text: "Field trips and outdoor challenges that build curiosity, courage and teamwork.", keys: ["excursions", "adventure"] },
+  { title: "Culture & fun days", text: "Pride in Ghanaian heritage, and fun days that bring the whole school together.", keys: ["traditional-day", "fun-days"] },
+  { title: "Learning experiences", text: "Career Day, Fruit Day and quizzes that link classroom topics to the real world.", keys: ["career-day", "fruit-day", "quizzes"] },
   { title: "Milestones & community", text: "Graduations and community activities that celebrate growth and service.", keys: ["graduation", "community"] },
 ];
 

@@ -32,7 +32,15 @@ export function HomeHero() {
       <motion.div style={{ y: bgY }} className="absolute inset-0 -z-10">
         {hero.src ? (
           <>
-            <Image src={hero.src} alt="" fill priority sizes="100vw" quality={80} className="object-cover" />
+            <Image
+              src={hero.src}
+              alt=""
+              fill
+              priority
+              sizes="100vw"
+              quality={80}
+              className="animate-kenburns object-cover object-[center_35%] motion-reduce:animate-none"
+            />
             <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,47,79,0.55)_0%,rgba(5,47,79,0.45)_50%,rgba(5,47,79,0.8)_100%)]" />
           </>
         ) : (
