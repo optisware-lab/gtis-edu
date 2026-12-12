@@ -19,7 +19,7 @@ export function schoolJsonLd() {
     name: site.name,
     alternateName: site.shortName,
     url: siteUrl,
-    logo: `${siteUrl}/icon.svg`,
+    logo: `${siteUrl}/images/gtis-logo.png`,
     image: `${siteUrl}/opengraph-image`,
     description: site.description,
     foundingDate: "2006-09",

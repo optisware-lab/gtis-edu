@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0c1d3c"/>
-  <circle cx="32" cy="32" r="25" fill="none" stroke="#dbb965" stroke-width="2"/>
-  <path d="M32 9.5l2.2 3.6-2.2 3.6-2.2-3.6z" fill="#dbb965"/>
-  <text x="32" y="40.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#f2e4bd" letter-spacing="-0.5">GT</text>
-</svg>
