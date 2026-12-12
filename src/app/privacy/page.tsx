@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { PageHero } from "@/components/sections/PageHero";
 import { site } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
@@ -34,14 +33,6 @@ export default function PrivacyPage() {
           <p>
             We only publish photographs of pupils with the appropriate consent of their parents or guardians. If you
             would like an image removed, please contact us and we will act promptly.
-          </p>
-          <p>
-            Photographs labelled “Illustrative photo” are not of GTIS pupils. They are freely licensed images of other
-            Ghanaian schools, used until our own photographs are ready. See{" "}
-            <Link href="/credits" className="font-semibold text-navy-900 underline decoration-gold-500 underline-offset-4">
-              photo credits
-            </Link>
-            .
           </p>
           <h2>Third-party services</h2>
           <p>

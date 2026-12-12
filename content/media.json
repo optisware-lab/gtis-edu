@@ -1,5 +1,5 @@
 {
-  "_readme": "Photos in /images/gtis are the school's own. A slot with a `credit` is a freely licensed stand-in photo of another Ghanaian school: the site labels it \"Illustrative photo\" and lists it on /credits. To replace one, set `src` to a GTIS photo, update `alt` and delete `credit`. While `src` is null the site shows a branded artwork panel.",
+  "_readme": "Every photo on the site is the school’s own, stored in /images/gtis. Only upload photos of GTIS with parental consent. While a slot’s `src` is null the site shows a branded artwork panel instead.",
   "logo": {
     "src": "/images/gtis-logo-transparent.png",
     "alt": "Golden Treasures International School crest: an eagle within a gold chain, with the motto Integrity & Excellence",
@@ -43,76 +43,34 @@
       "height": 810
     },
     "traditional-day": {
-      "src": "/images/illustrative/traditional-day.webp",
+      "src": null,
       "alt": "Two smiling children in kente and traditional headwraps",
-      "caption": "Traditional Day",
-      "credit": {
-        "title": "Happy Gift Bearers",
-        "author": "Kafuiday",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Happy_Gift_Bearers.jpg"
-      }
+      "caption": "Traditional Day"
     },
     "career-day": {
-      "src": "/images/illustrative/career-day.webp",
+      "src": null,
       "alt": "A pupil writing a list on the classroom blackboard",
-      "caption": "Professional Day",
-      "credit": {
-        "title": "Student writing on a blackboard 02",
-        "author": "Kwameghana(Bright Kwame Ayisi)",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source": "https://commons.wikimedia.org/wiki/File:Student_writing_on_a_blackboard_02.jpg"
-      }
+      "caption": "Professional Day"
     },
     "fruit-day": {
-      "src": "/images/illustrative/fruit-day.webp",
+      "src": null,
       "alt": "Pineapples and fresh fruit on display at a market in Accra",
-      "caption": "Fruit Day",
-      "credit": {
-        "title": "Fruits on display at the Adabraka market in Ghana",
-        "author": "Uprising Man",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Fruits_on_display_at_the_Adabraka_market_in_Ghana.jpg"
-      }
+      "caption": "Fruit Day"
     },
     "graduation": {
-      "src": "/images/illustrative/graduation.webp",
+      "src": null,
       "alt": "Two smiling pupils in striped school uniforms",
-      "caption": "Celebrating success",
-      "credit": {
-        "title": "A group of students",
-        "author": "Kwameghana(Bright Kwame Ayisi)",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source": "https://commons.wikimedia.org/wiki/File:A_group_of_students.jpg"
-      }
+      "caption": "Celebrating success"
     },
     "quizzes": {
-      "src": "/images/illustrative/quizzes.webp",
+      "src": null,
       "alt": "A young contestant speaking at a microphone during a spelling bee",
-      "caption": "Inter-school competitions",
-      "credit": {
-        "title": "2020 Ghana Spelling Bee Grand Finale 15",
-        "author": "U.S. Embassy Ghana",
-        "license": "Public domain",
-        "licenseUrl": null,
-        "source": "https://commons.wikimedia.org/wiki/File:2020_Ghana_Spelling_Bee_Grand_Finale_15.jpg"
-      }
+      "caption": "Inter-school competitions"
     },
     "community": {
-      "src": "/images/illustrative/community.webp",
+      "src": null,
       "alt": "Children in traditional dress performing a dance at a school ceremony",
-      "caption": "Community",
-      "credit": {
-        "title": "A&B Schools opening ceremony children B002",
-        "author": "Official photographer of USAID Africa/Ghana",
-        "license": "Public domain",
-        "licenseUrl": null,
-        "source": "https://commons.wikimedia.org/wiki/File:A%26B_Schools_opening_ceremony_children_B002.jpg"
-      }
+      "caption": "Community"
     },
     "campus": {
       "src": "/images/gtis/gtis-family.webp",

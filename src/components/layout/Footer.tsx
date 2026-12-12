@@ -138,11 +138,6 @@ export function Footer() {
               </Link>
             </li>
             <li>
-              <Link href="/credits" className="hover:text-gold-300">
-                Photo credits
-              </Link>
-            </li>
-            <li>
               <a href="/sitemap.xml" className="hover:text-gold-300">
                 Site map
               </a>
