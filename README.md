@@ -72,7 +72,7 @@ Set in your hosting environment:
 | `RESEND_API_KEY` | API key from resend.com (server-only) |
 | `ENQUIRY_FROM` | Sender on a domain verified in Resend, e.g. `GTIS Website <enquiries@gtischool.com>` |
 | `ENQUIRY_TO` | Destination inbox(es); defaults to `treasures.school@gmail.com` |
-| `NEXT_PUBLIC_SITE_URL` | Live site address, e.g. `https://www.gtischool.com` |
+| `NEXT_PUBLIC_SITE_URL` | Live site address. Leave unset on Vercel to use the project domain; set it only when the school domain has working HTTPS, or link previews (WhatsApp, Facebook) lose their image |
 
 **Until `RESEND_API_KEY` and `ENQUIRY_FROM` are set, the form will not pretend to send.** It returns a clear "temporarily unavailable" message with the school phone number and email.
 

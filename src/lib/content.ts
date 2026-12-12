@@ -139,7 +139,17 @@ export function getDepartment(slug: string) {
 
 /* ------------------------------------------------------------------ helpers */
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? site.url).replace(/\/$/, "");
+/**
+ * Public address used for canonical links, the sitemap and link previews
+ * (WhatsApp, Facebook). Order: NEXT_PUBLIC_SITE_URL if set, then the Vercel
+ * production domain, then site.json. Set NEXT_PUBLIC_SITE_URL once the
+ * school's own domain serves this site over working HTTPS.
+ */
+export const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "") ||
+  site.url
+).replace(/\/$/, "");
 
 export function yearsSinceFounding(now = new Date()) {
   const founded = new Date(site.founded);
