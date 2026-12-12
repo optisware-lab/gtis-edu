@@ -20,6 +20,11 @@
   --color-gold-600: #c99600;
   --color-gold-700: #8a6300; /* yellow-family text on white (AA) */
 
+  /* Dark red: the third official school colour (brochure) */
+  --color-crimson-600: #a3243a;
+  --color-crimson-700: #8b1d2f;
+  --color-crimson-100: #f8e6e9;
+
   --color-ivory-50: #ffffff;
   --color-ivory-100: #f3f8fc;
   --color-ivory-200: #e6eef5;
@@ -123,9 +128,10 @@
     background: var(--color-gold-400);
   }
 
-  /* Brand stripe: crest blue + yellow */
-  .kente {
-    background-image: linear-gradient(90deg, var(--color-navy-800) 0 50%, var(--color-gold-400) 50% 100%);
+  /* Brand stripe: the official school colours, golden yellow, dark red and dark blue */
+  .kente,
+  .brand-stripe {
+    background-image: linear-gradient(90deg, var(--color-gold-400) 0 33.34%, var(--color-crimson-700) 33.34% 66.67%, var(--color-navy-950) 66.67% 100%);
   }
   /* Soft light on blue surfaces (replaces texture) */
   .kente-weave {

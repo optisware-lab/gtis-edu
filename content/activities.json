@@ -25,6 +25,14 @@
       "photoKey": "fun-day"
     },
     {
+      "key": "yellow-day",
+      "title": "Yellow Day",
+      "kicker": "School spirit",
+      "text": "Pupils and staff come to school dressed all in yellow, the school’s official colour, for a day of educational and fun games such as lime and spoon races, a spelling bee and the bouncy castle.",
+      "icon": "sparkles",
+      "photoKey": "yellow-day"
+    },
+    {
       "key": "traditional-day",
       "title": "Traditional Day",
       "kicker": "Culture & heritage",
@@ -34,9 +42,9 @@
     },
     {
       "key": "career-day",
-      "title": "Career Day",
+      "title": "Professional Day",
       "kicker": "Future readiness",
-      "text": "Children dress as the professionals they dream of becoming and explore the world of work, turning ambition into conversation and conversation into purpose.",
+      "text": "Pupils come to school dressed in the attire of the profession they dream of. The excitement builds for weeks, and the day helps children see how their education can carry them towards that dream.",
       "icon": "briefcase",
       "photoKey": "career-day"
     },
@@ -49,12 +57,28 @@
       "photoKey": "fruit-day"
     },
     {
+      "key": "anniversary",
+      "title": "School Anniversary",
+      "kicker": "Every 18 September",
+      "text": "GTIS celebrates its founding on 18 September each year with a week of activities, including a symposium, in-service training for staff and an anniversary ceremony that thanks parents and guardians for their support.",
+      "icon": "cake",
+      "photoKey": "anniversary"
+    },
+    {
       "key": "graduation",
       "title": "Graduation",
       "kicker": "Milestones",
-      "text": "Our Graduation, Speech and Prize Giving Day honours each class moving to its next stage, with awards, poetry and performances for proud families.",
+      "text": "Each academic year our Graduation, Speech and Prize Giving Day moves a class on to its next stage of education, with awards, poetry and performances for proud families.",
       "icon": "graduation-cap",
       "photoKey": "graduation"
+    },
+    {
+      "key": "open-day",
+      "title": "Open Day",
+      "kicker": "Partnership with parents",
+      "text": "At the beginning and end of each academic year, parents and guardians meet teachers to review their child’s progress and share ideas for how they can grow.",
+      "icon": "users",
+      "photoKey": "open-day"
     },
     {
       "key": "quizzes",

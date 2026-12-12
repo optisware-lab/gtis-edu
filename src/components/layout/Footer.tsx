@@ -8,7 +8,8 @@ import { mainNav } from "./nav";
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="border-t border-ivory-200 bg-white text-ink" aria-labelledby="footer-heading">
+    <footer className="bg-white text-ink" aria-labelledby="footer-heading">
+      <div className="brand-stripe h-1.5" aria-hidden="true" />
       <h2 id="footer-heading" className="sr-only">
         Footer
       </h2>

@@ -19,6 +19,8 @@ export type Department = {
   focus: { title: string; text: string }[];
   highlight: string;
   photoKey: string;
+  /** Class levels in this department, e.g. Nursery I or Grade 1 */
+  levels?: string[];
 };
 
 export type NewsItem = {

@@ -13,6 +13,7 @@ The site only states facts from the sources below. Nothing about accreditation, 
 | Hours Mon–Fri 7:00–17:00, Sat 8:00–13:00 | School brief |
 | Activities: Traditional Day, Career Day, Fruit Day, graduation, inter-school quizzes, community awareness | School brief |
 | 16th Graduation, Speech and Prize Giving Day, 24 July 2025; 20 KG2 graduates; theme "Empowered by Excellence: Guided by Integrity"; remarks by Mrs Elizabeth Esi Ogbey and Mrs Laweh (paraphrased) | [Ghana News Agency, 25 July 2025](https://gna.org.gh/2025/07/golden-treasures-international-school-holds-graduation-ceremony/) |
+| Founded 18 September 2006 by Mrs Rejoice Lawer (inspired by Isaiah 45:3); vision and mission; registered with GES; limited liability company, directors Mr George Lawer and Mrs Rejoice Lawer; preschool from 6 months (Nursery I–II, KG I–II) blending GES KG and American early childhood programmes to Montessori standards; Primary Grade 1–6; inclusive learning environment principles; colours golden yellow, dark red, dark blue and their meanings; slogan "Home away from home"; Yellow Day, Professional Day, School Anniversary (18 Sept), Birthdays, Graduation, Open Day | GTIS profile brochure (supplied by the school) |
 | Official crest and motto "Integrity & Excellence" | Crest supplied with the redesign brief (`public/images/gtis-logo.png`) |
 | "Years of educating" counter | Calculated from September 2006 at build time (20 in 2026) |
 

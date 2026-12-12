@@ -124,7 +124,7 @@ export default function HomePage() {
             <span className="accent-rule mt-5" aria-hidden="true" />
             <p className="mt-6 text-[1.05rem] leading-relaxed text-muted">
               Lessons come alive through experience. Excursions, adventure play and fun days sit alongside Traditional
-              Day, Career Day, Fruit Day and inter-school quizzes, giving children real reasons to explore, speak,
+              Day, Professional Day, Yellow Day and inter-school quizzes, giving children real reasons to explore, speak,
               create, compete and care.
             </p>
             <Link href="/academics" className="cta-link mt-7 text-gold-700 hover:text-navy-900">
@@ -226,7 +226,7 @@ export default function HomePage() {
                       Our year is full of <strong className="font-extrabold">special days.</strong>
                     </p>
                     <ul className="mt-5 space-y-2.5 text-white/85">
-                      {["Traditional Day", "Career Day", "Fruit Day", "Inter-school quizzes", "Graduation"].map((x) => (
+                      {["Yellow Day", "Professional Day", "School Anniversary, 18 September", "Open Day", "Graduation"].map((x) => (
                         <li key={x} className="flex items-center gap-2.5">
                           <Check className="h-4 w-4 text-gold-400" aria-hidden="true" /> {x}
                         </li>

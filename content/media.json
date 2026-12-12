@@ -57,7 +57,7 @@
     "career-day": {
       "src": "/images/illustrative/career-day.webp",
       "alt": "A pupil writing a list on the classroom blackboard",
-      "caption": "Career Day",
+      "caption": "Professional Day",
       "credit": {
         "title": "Student writing on a blackboard 02",
         "author": "Kwameghana(Bright Kwame Ayisi)",
@@ -197,6 +197,21 @@
       "caption": "Proud learners",
       "width": 750,
       "height": 500
+    },
+    "yellow-day": {
+      "src": null,
+      "alt": "GTIS pupils and staff dressed in yellow on Yellow Day",
+      "caption": "Yellow Day"
+    },
+    "anniversary": {
+      "src": null,
+      "alt": "The GTIS school anniversary celebration",
+      "caption": "School Anniversary"
+    },
+    "open-day": {
+      "src": null,
+      "alt": "Parents meeting teachers on GTIS Open Day",
+      "caption": "Open Day"
     }
   },
   "gallery": [

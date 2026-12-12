@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Gallery",
-  description: "Photos of school life at Golden Treasures International School, Tema: graduation, Traditional Day, Career Day, Fruit Day and more.",
+  description: "Photos of school life at Golden Treasures International School, Tema: excursions, fun days, classrooms and celebrations and more.",
   path: "/gallery",
 });
 

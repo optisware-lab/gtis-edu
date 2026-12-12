@@ -5,7 +5,7 @@
       "name": "Preschool",
       "kicker": "Early Childhood",
       "tagline": "Building strong foundations through early childhood development.",
-      "summary": "Where GTIS began in 2006. Our preschool gives young children a warm, safe and stimulating start, building the habits, language and confidence that everything else rests on.",
+      "summary": "Where GTIS began in 2006. Our early childhood centre welcomes children from six months old, through Nursery I, Nursery II, Kindergarten I and Kindergarten II. The curriculum blends the Ghana Education Service kindergarten programme with American early childhood approaches, to Montessori standards.",
       "focus": [
         {
           "title": "Language & early literacy",
@@ -25,14 +25,20 @@
         }
       ],
       "highlight": "Each year our kindergarten graduates celebrate their move into basic school at the GTIS Graduation, Speech and Prize Giving Day.",
-      "photoKey": "preschool"
+      "photoKey": "preschool",
+      "levels": [
+        "Nursery I",
+        "Nursery II",
+        "Kindergarten I",
+        "Kindergarten II"
+      ]
     },
     {
       "slug": "primary",
       "name": "Primary School",
       "kicker": "Primary",
       "tagline": "Developing knowledge, creativity, confidence and essential academic skills.",
-      "summary": "Our primary years turn early curiosity into solid skills. Pupils strengthen reading, writing and numeracy, discover science and the world around them, and grow in confidence through activities, presentations and teamwork.",
+      "summary": "Primary runs from Grade 1 to Grade 6 and turns early curiosity into solid skills. Pupils strengthen reading, writing and numeracy, discover science and the world around them, and grow in confidence through activities, presentations and teamwork.",
       "focus": [
         {
           "title": "Core skills",
@@ -51,8 +57,16 @@
           "text": "Responsibility, respect and integrity practised every day."
         }
       ],
-      "highlight": "Days such as Traditional Day, Fruit Day and Career Day bring classroom learning to life.",
-      "photoKey": "primary"
+      "highlight": "Days such as Yellow Day, Traditional Day, Fruit Day and Professional Day bring classroom learning to life.",
+      "photoKey": "primary",
+      "levels": [
+        "Grade 1",
+        "Grade 2",
+        "Grade 3",
+        "Grade 4",
+        "Grade 5",
+        "Grade 6"
+      ]
     },
     {
       "slug": "junior-high",
@@ -71,7 +85,7 @@
         },
         {
           "title": "Future readiness",
-          "text": "Career Day conversations that connect classroom learning to real work and real lives."
+          "text": "Professional Day and career conversations that connect classroom learning to real work and real lives."
         },
         {
           "title": "Leadership & service",

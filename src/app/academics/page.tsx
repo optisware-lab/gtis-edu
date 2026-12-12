@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, BookOpen, Lightbulb, MessagesSquare, Users } from "lucide-react";
+import { ArrowRight, Compass, HeartHandshake, Lightbulb, MessagesSquare, Palette, Shapes } from "lucide-react";
 import { PageHero } from "@/components/sections/PageHero";
 import { AdmissionsCTA } from "@/components/sections/AdmissionsCTA";
 import { Photo } from "@/components/ui/Photo";
@@ -15,11 +15,13 @@ export const metadata = pageMeta({
   path: "/academics",
 });
 
+/** The five principles of the GTIS "inclusive learning environment" (school profile brochure). */
 const approach = [
-  { icon: Users, title: "Known by name", text: "Teachers who know each child well can encourage, stretch and support them at the right moments." },
-  { icon: BookOpen, title: "Strong foundations", text: "Literacy and numeracy come first, because confident readers and thinkers can learn anything." },
-  { icon: Lightbulb, title: "Learning by experience", text: "Themed days, performances and competitions bring subjects to life beyond the textbook." },
-  { icon: MessagesSquare, title: "Partnership with parents", text: "Families and teachers working closely together, from homework to the big questions." },
+  { icon: Shapes, title: "Every sense", text: "Children learn through all their senses: seeing, hearing, touching and moving as they explore." },
+  { icon: Lightbulb, title: "Their own interests", text: "Teachers build learning together with children, starting from what makes them curious." },
+  { icon: Compass, title: "Choice & independence", text: "Children make choices, play independently and learn to collaborate with others." },
+  { icon: Palette, title: "Beautiful spaces", text: "Aesthetically appealing classrooms invite wonder, calm, joy and deep engagement." },
+  { icon: MessagesSquare, title: "Reflection", text: "Children share their excitement and reflect on what they have learned through conversation." },
 ];
 
 export default function AcademicsPage() {
@@ -66,12 +68,13 @@ export default function AcademicsPage() {
             eyebrow="Our learning approach"
             title={
               <>
-                Caring, structured and <Em>alive with experience.</Em>
+                An inclusive <Em>learning environment.</Em>
               </>
             }
+            intro="There are many different ways to be smart. Intelligence grows as children interact with their teachers, their materials and each other, so we design every space and routine to make those interactions rich."
             align="center"
           />
-          <ul className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {approach.map((a, i) => (
               <Reveal as="li" key={a.title} delay={i * 0.1} className="rounded-[var(--radius-card)] bg-white p-8 shadow-soft ring-1 ring-navy-900/5">
                 <span className="grid h-12 w-12 place-items-center rounded-xl bg-navy-900 text-gold-300">
@@ -81,6 +84,16 @@ export default function AcademicsPage() {
                 <p className="mt-3 leading-relaxed text-muted">{a.text}</p>
               </Reveal>
             ))}
+            <Reveal as="li" delay={0.5} className="rounded-[var(--radius-card)] bg-gold-400 p-8 text-navy-950">
+              <span className="grid h-12 w-12 place-items-center rounded-xl bg-navy-950 text-gold-300">
+                <HeartHandshake className="h-6 w-6" aria-hidden="true" />
+              </span>
+              <h3 className="mt-6 text-xl font-extrabold uppercase">A caring teacher</h3>
+              <p className="mt-3 leading-relaxed text-navy-950/85">
+                Children who feel secure and supported experiment, try new things and express their ideas. A caring,
+                responsive teacher makes that possible.
+              </p>
+            </Reveal>
           </ul>
           <Reveal className="mx-auto mt-14 max-w-2xl text-center">
             <p className="leading-relaxed text-muted">

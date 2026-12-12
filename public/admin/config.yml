@@ -150,6 +150,7 @@ collections:
                   - { name: title, label: Title, widget: string }
                   - { name: text, label: Text, widget: text }
               - { name: highlight, label: Highlight, widget: text }
+              - { name: levels, label: Class levels, widget: list, required: false }
               - { name: photoKey, label: Photo slot, widget: string }
 
       - name: testimonials

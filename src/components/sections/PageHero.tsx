@@ -62,6 +62,7 @@ export function PageHero({
           {children && <Reveal delay={0.45}>{children}</Reveal>}
         </div>
       </div>
+      <div className="brand-stripe absolute inset-x-0 bottom-0 h-1.5" aria-hidden="true" />
     </section>
   );
 }

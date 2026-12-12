@@ -3,6 +3,7 @@ import {
   Apple,
   BookOpen,
   Briefcase,
+  Cake,
   GraduationCap,
   HeartHandshake,
   Landmark,
@@ -11,6 +12,7 @@ import {
   Shapes,
   Sparkles,
   Trophy,
+  Users,
   type LucideIcon,
 } from "lucide-react";
 import { getSlot } from "@/lib/content";
@@ -30,6 +32,9 @@ const art: Record<string, { tone: Tone; icon: LucideIcon; motif: "rings" | "diam
   quizzes: { tone: "ivory", icon: Trophy, motif: "diamonds" },
   community: { tone: "teal", icon: HeartHandshake, motif: "arcs" },
   campus: { tone: "ivory", icon: School, motif: "grid" },
+  "yellow-day": { tone: "gold", icon: Sparkles, motif: "rings" },
+  anniversary: { tone: "navy", icon: Cake, motif: "arcs" },
+  "open-day": { tone: "teal", icon: Users, motif: "grid" },
 };
 
 const tones: Record<Tone, { bg: string; fg: string; line: string; label: string }> = {

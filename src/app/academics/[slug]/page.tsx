@@ -52,6 +52,18 @@ export default async function DepartmentPage({ params }: PageProps<"/academics/[
               About our {d.name.toLowerCase()}
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-muted">{d.summary}</p>
+            {d.levels && d.levels.length > 0 && (
+              <div className="mt-6">
+                <h3 className="text-xs font-bold uppercase tracking-[0.16em] text-navy-900">Class levels</h3>
+                <ul className="mt-3 flex flex-wrap gap-2">
+                  {d.levels.map((l) => (
+                    <li key={l} className="rounded-full bg-navy-100 px-3.5 py-1.5 text-sm font-semibold text-navy-900">
+                      {l}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
             <div className="mt-8 flex items-start gap-4 rounded-2xl border border-gold-400/40 bg-gold-200/25 p-6">
               <Sparkles className="mt-0.5 h-5 w-5 shrink-0 text-gold-700" aria-hidden="true" />
               <p className="leading-relaxed text-navy-900">{d.highlight}</p>

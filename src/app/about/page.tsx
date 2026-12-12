@@ -18,7 +18,7 @@ const timeline = [
   {
     year: "2006",
     title: "A school is born",
-    text: "Golden Treasures International School opens its doors in September in Community 1, Tema, with a focus on early childhood development.",
+    text: "Golden Treasures International School opens its doors on 18 September in Community 1, Tema, with a focus on early childhood development.",
   },
   {
     year: "Expansion",
@@ -34,6 +34,30 @@ const timeline = [
     year: "2025",
     title: "16th Graduation, Speech & Prize Giving Day",
     text: "Twenty KG2 pupils graduate under the theme “Empowered by Excellence: Guided by Integrity”, an occasion covered by the Ghana News Agency.",
+  },
+];
+
+const colours = [
+  {
+    name: "Golden yellow",
+    meaning: "Treasure of the highest standard",
+    text: "Yellow stands for the value we place on every child: the treasure of their parents and of the nation, to be prepared and nurtured.",
+    swatch: "bg-gold-400",
+    ink: "text-navy-950",
+  },
+  {
+    name: "Dark red",
+    meaning: "Nobility & leadership",
+    text: "Red is the colour of fire, power and importance. At GTIS it speaks of the nobility and leadership we nurture in our future leaders.",
+    swatch: "bg-crimson-700",
+    ink: "text-white",
+  },
+  {
+    name: "Dark blue",
+    meaning: "Heavenly grace",
+    text: "Blue carries the Biblical meaning of heavenly grace, reflecting the high standard of moral discipline, grounded in Biblical lessons, that we keep for young children.",
+    swatch: "bg-navy-950",
+    ink: "text-white",
   },
 ];
 
@@ -82,6 +106,10 @@ export default function AboutPage() {
               Service kindergarten programme with American early childhood approaches to Montessori standards, and its
               slogan sums up how families feel about it: “{site.slogan}”.
             </p>
+            <p>
+              The school is a registered limited liability company. Its directors are Mr George Lawer and Mrs Rejoice
+              Lawer, both of Tema.
+            </p>
           </Reveal>
         </div>
 
@@ -120,6 +148,39 @@ export default function AboutPage() {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* School colours */}
+      <section aria-labelledby="colours-heading" className="container-x pt-24 sm:pt-32">
+        <SectionHeading
+          id="colours-heading"
+          eyebrow="Our colours"
+          title={
+            <>
+              Colours with <Em>meaning.</Em>
+            </>
+          }
+          intro="The official colours of Golden Treasures International School are golden yellow, dark red and dark blue. Each one carries a promise to our pupils."
+        />
+        <ul className="mt-14 grid gap-6 md:grid-cols-3">
+          {colours.map((c, i) => (
+            <Reveal as="li" key={c.name} delay={i * 0.1} className="overflow-hidden rounded-[var(--radius-card)] bg-white shadow-soft ring-1 ring-navy-900/5">
+              <div className={`relative h-36 ${c.swatch}`}>
+                <span className={`absolute bottom-4 left-6 text-xs font-bold uppercase tracking-[0.18em] ${c.ink}`}>{c.name}</span>
+              </div>
+              <div className="p-7">
+                <h3 className="text-xl font-extrabold uppercase tracking-tight text-navy-900">{c.meaning}</h3>
+                <p className="mt-3 leading-relaxed text-muted">{c.text}</p>
+              </div>
+            </Reveal>
+          ))}
+        </ul>
+        <Reveal className="mt-10 flex flex-col items-start justify-between gap-4 rounded-[var(--radius-card)] bg-navy-950 p-8 text-white sm:flex-row sm:items-center sm:p-10">
+          <p className="text-[clamp(1.4rem,3vw,2.1rem)] font-light leading-tight">
+            Golden Treasures… <strong className="font-extrabold uppercase text-gold-300">{site.slogan}!</strong>
+          </p>
+          <span className="brand-stripe h-2 w-24 rounded-full" aria-hidden="true" />
+        </Reveal>
       </section>
 
       {/* Philosophy & values */}
