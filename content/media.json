@@ -43,34 +43,46 @@
       "height": 810
     },
     "traditional-day": {
-      "src": null,
-      "alt": "Two smiling children in kente and traditional headwraps",
-      "caption": "Traditional Day"
+      "src": "/images/gtis/excursion-joy.webp",
+      "alt": "GTIS pupils in colourful shirts cheering together outdoors",
+      "caption": "Celebrating together",
+      "width": 1080,
+      "height": 810
     },
     "career-day": {
-      "src": null,
-      "alt": "A pupil writing a list on the classroom blackboard",
-      "caption": "Professional Day"
+      "src": "/images/gtis/primary-pupils.webp",
+      "alt": "Four GTIS pupils standing proudly in their school uniforms",
+      "caption": "Dreaming big",
+      "width": 2000,
+      "height": 1500
     },
     "fruit-day": {
-      "src": null,
-      "alt": "Pineapples and fresh fruit on display at a market in Accra",
-      "caption": "Fruit Day"
+      "src": "/images/gtis/preschool-class.webp",
+      "alt": "GTIS preschool pupils smiling around a classroom table of colourful learning materials",
+      "caption": "Learning together",
+      "width": 1149,
+      "height": 788
     },
     "graduation": {
-      "src": null,
-      "alt": "Two smiling pupils in striped school uniforms",
-      "caption": "Celebrating success"
+      "src": "/images/gtis/kg-class-teacher.webp",
+      "alt": "A GTIS kindergarten class seated with their teacher in a bright classroom",
+      "caption": "Our kindergarten class",
+      "width": 750,
+      "height": 492
     },
     "quizzes": {
-      "src": null,
-      "alt": "A young contestant speaking at a microphone during a spelling bee",
-      "caption": "Inter-school competitions"
+      "src": "/images/gtis/ict-books.webp",
+      "alt": "Two GTIS pupils proudly holding up their books",
+      "caption": "Proud learners",
+      "width": 750,
+      "height": 500
     },
     "community": {
-      "src": null,
-      "alt": "Children in traditional dress performing a dance at a school ceremony",
-      "caption": "Community"
+      "src": "/images/gtis/excursion-friends.webp",
+      "alt": "A group of GTIS pupils and teachers together outdoors",
+      "caption": "Friends & community",
+      "width": 1080,
+      "height": 810
     },
     "campus": {
       "src": "/images/gtis/gtis-family.webp",
@@ -157,19 +169,25 @@
       "height": 500
     },
     "yellow-day": {
-      "src": null,
-      "alt": "GTIS pupils and staff dressed in yellow on Yellow Day",
-      "caption": "Yellow Day"
+      "src": "/images/gtis/fun-day-portrait.webp",
+      "alt": "GTIS pupils in yellow shirts, caps and sunglasses enjoying a school fun day",
+      "caption": "School spirit",
+      "width": 1500,
+      "height": 2000
     },
     "anniversary": {
-      "src": null,
-      "alt": "The GTIS school anniversary celebration",
-      "caption": "School Anniversary"
+      "src": "/images/gtis/gtis-family.webp",
+      "alt": "GTIS pupils, teachers and staff gathered for a group photo",
+      "caption": "The GTIS family",
+      "width": 1280,
+      "height": 958
     },
     "open-day": {
-      "src": null,
-      "alt": "Parents meeting teachers on GTIS Open Day",
-      "caption": "Open Day"
+      "src": "/images/gtis/excursion-storytime.webp",
+      "alt": "GTIS pupils sitting together on the grass with their teachers",
+      "caption": "Teachers & pupils",
+      "width": 1080,
+      "height": 810
     }
   },
   "gallery": [
