@@ -1,5 +1,5 @@
 {
-  "_readme": "Every photo on the site is the school’s own, stored in /images/gtis. Only upload photos of GTIS with parental consent. While a slot’s `src` is null the site shows a branded artwork panel instead.",
+  "_readme": "Photos of people are the school’s own, stored in /images/gtis; only upload photos of GTIS with parental consent. /images/stock holds public-domain (CC0) photos with no people, such as the Fruit Day fruit. While a slot’s `src` is null the site shows a branded artwork panel instead.",
   "logo": {
     "src": "/images/gtis-logo-transparent.png",
     "alt": "Golden Treasures International School crest: an eagle within a gold chain, with the motto Integrity & Excellence",
@@ -57,11 +57,11 @@
       "height": 1500
     },
     "fruit-day": {
-      "src": "/images/gtis/preschool-class.webp",
-      "alt": "GTIS preschool pupils smiling around a classroom table of colourful learning materials",
-      "caption": "Learning together",
-      "width": 1149,
-      "height": 788
+      "src": "/images/stock/fruit-day-oranges.webp",
+      "alt": "Baskets piled high with fresh green oranges",
+      "caption": "Fresh fruit",
+      "width": 2000,
+      "height": 1333
     },
     "graduation": {
       "src": "/images/gtis/kg-class-teacher.webp",
