@@ -8,7 +8,7 @@ const tiles = [
   { slot: "trip-friends", className: "col-span-2 aspect-[4/3] lg:row-span-2 lg:aspect-auto" },
   { slot: "zipline", className: "aspect-[3/4] lg:row-span-2 lg:aspect-auto" },
   { slot: "fun-day-2", className: "aspect-[3/4] lg:row-span-2 lg:aspect-auto" },
-  { slot: "canopy", className: "col-span-2 aspect-[16/9] lg:aspect-auto lg:min-h-[16rem]" },
+  { slot: "march-past", className: "col-span-2 aspect-[16/9] lg:aspect-auto lg:min-h-[16rem]" },
 ];
 
 /** Photo-led, emotional band of real GTIS moments in the brand blue and yellow. */

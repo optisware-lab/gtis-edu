@@ -43,11 +43,11 @@
       "height": 810
     },
     "traditional-day": {
-      "src": "/images/gtis/excursion-joy.webp",
-      "alt": "GTIS pupils in colourful shirts cheering together outdoors",
-      "caption": "Celebrating together",
+      "src": "/images/gtis/traditional-day.webp",
+      "alt": "GTIS pupils dressed in colourful kente and traditional Ghanaian outfits on Traditional Day",
+      "caption": "Traditional Day",
       "width": 1080,
-      "height": 810
+      "height": 864
     },
     "career-day": {
       "src": "/images/gtis/primary-pupils.webp",
@@ -64,23 +64,23 @@
       "height": 1333
     },
     "graduation": {
-      "src": "/images/gtis/kg-class-teacher.webp",
-      "alt": "A GTIS kindergarten class seated with their teacher in a bright classroom",
-      "caption": "Our kindergarten class",
-      "width": 750,
-      "height": 492
+      "src": "/images/gtis/graduation-cap-toss.webp",
+      "alt": "GTIS kindergarten graduates in purple and gold gowns throwing their caps in the air as teachers cheer behind them",
+      "caption": "Graduation day",
+      "width": 1080,
+      "height": 1080
     },
     "quizzes": {
-      "src": "/images/gtis/ict-books.webp",
-      "alt": "Two GTIS pupils proudly holding up their books",
-      "caption": "Proud learners",
-      "width": 750,
-      "height": 500
+      "src": "/images/gtis/auditorium-yellow.webp",
+      "alt": "GTIS pupils in school shirts seated together in an auditorium at an inter-school event",
+      "caption": "Representing GTIS",
+      "width": 810,
+      "height": 1080
     },
     "community": {
-      "src": "/images/gtis/excursion-friends.webp",
-      "alt": "A group of GTIS pupils and teachers together outdoors",
-      "caption": "Friends & community",
+      "src": "/images/gtis/outing-lunch.webp",
+      "alt": "GTIS pupils and teachers sharing lunch together in a stadium stand on an outing",
+      "caption": "Sharing a meal",
       "width": 1080,
       "height": 810
     },
@@ -176,21 +176,59 @@
       "height": 2000
     },
     "anniversary": {
-      "src": "/images/gtis/gtis-family.webp",
-      "alt": "GTIS pupils, teachers and staff gathered for a group photo",
-      "caption": "The GTIS family",
-      "width": 1280,
-      "height": 958
+      "src": "/images/gtis/school-band.webp",
+      "alt": "The GTIS school band in white uniforms with drums and trombones",
+      "caption": "The GTIS band",
+      "width": 1080,
+      "height": 810
     },
     "open-day": {
-      "src": "/images/gtis/excursion-storytime.webp",
-      "alt": "GTIS pupils sitting together on the grass with their teachers",
+      "src": "/images/gtis/preschool-graduates-teacher.webp",
+      "alt": "GTIS preschool pupils in white shirts and bow ties with their teacher in front of the school banner",
       "caption": "Teachers & pupils",
       "width": 1080,
       "height": 810
+    },
+    "graduation-dance": {
+      "src": "/images/gtis/graduation-dance.webp",
+      "alt": "GTIS kindergarten pupils in white shirts and bow ties dancing on stage in front of the school banner",
+      "caption": "On stage",
+      "width": 1080,
+      "height": 720
+    },
+    "graduate-portrait": {
+      "src": "/images/gtis/graduate-portrait.webp",
+      "alt": "A proud GTIS kindergarten graduate in her purple and gold gown in front of the school crest",
+      "caption": "Proud graduate",
+      "width": 810,
+      "height": 1080
+    },
+    "auditorium-pink": {
+      "src": "/images/gtis/auditorium-pink.webp",
+      "alt": "GTIS pupils in pink school shirts smiling in an auditorium",
+      "caption": "Out & about",
+      "width": 810,
+      "height": 1080
+    },
+    "march-past": {
+      "src": "/images/gtis/march-past.webp",
+      "alt": "GTIS pupils in white school shirts marching in line across the school field",
+      "caption": "March past",
+      "width": 1080,
+      "height": 607
     }
   },
   "gallery": [
+    {
+      "id": "g18",
+      "category": "Graduation",
+      "slot": "graduation"
+    },
+    {
+      "id": "g19",
+      "category": "Graduation",
+      "slot": "graduate-portrait"
+    },
     {
       "id": "g1",
       "category": "Excursions",
@@ -275,6 +313,46 @@
       "id": "g17",
       "category": "Excursions",
       "slot": "canopy"
+    },
+    {
+      "id": "g20",
+      "category": "Graduation",
+      "slot": "graduation-dance"
+    },
+    {
+      "id": "g21",
+      "category": "Graduation",
+      "slot": "open-day"
+    },
+    {
+      "id": "g22",
+      "category": "Culture",
+      "slot": "traditional-day"
+    },
+    {
+      "id": "g23",
+      "category": "Events",
+      "slot": "anniversary"
+    },
+    {
+      "id": "g24",
+      "category": "Events",
+      "slot": "march-past"
+    },
+    {
+      "id": "g25",
+      "category": "Events",
+      "slot": "quizzes"
+    },
+    {
+      "id": "g26",
+      "category": "Events",
+      "slot": "auditorium-pink"
+    },
+    {
+      "id": "g27",
+      "category": "Excursions",
+      "slot": "community"
     }
   ]
 }

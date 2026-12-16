@@ -23,14 +23,14 @@ const values: ValueSlide[] = [
     title: "Integrity",
     subtitle: "Honesty & principle",
     text: "We teach children to do what is right, in easy times and hard ones: to be truthful, fair and responsible, and to be proud of who they are and where they come from.",
-    slot: "kg-class",
+    slot: "traditional-day",
     color: "#0a7abd",
   },
   {
     title: "Excellence",
     subtitle: "Effort & achievement",
     text: "We ask for each child’s best and celebrate it, in the classroom, on stage, in competition and at graduation, so that hard work becomes a habit for life.",
-    slot: "ict",
+    slot: "graduate-portrait",
     color: "#c99600",
   },
   {
@@ -47,7 +47,7 @@ const learnSlides: LearnSlide[] = [
   { slot: "care", title: "Adventure, hand in hand", kicker: "Confidence & teamwork" },
   { slot: "trip-bus", title: "Off on a field trip", kicker: "Excursions" },
   { slot: "fun-day", title: "Fun days", kicker: "Joy & belonging" },
-  { slot: "ict", title: "Proud learners", kicker: "In the classroom" },
+  { slot: "graduation-dance", title: "On stage", kicker: "Performances & confidence" },
 ];
 
 const circles: CircleItem[] = [

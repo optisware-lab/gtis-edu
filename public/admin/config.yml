@@ -188,7 +188,7 @@ collections:
               - { name: primary, label: Primary, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
               - { name: jhs, label: Junior High, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
               - { name: traditional-day, label: Traditional Day, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
-              - { name: career-day, label: Career Day, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: career-day, label: Professional Day, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
               - { name: fruit-day, label: Fruit Day, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
               - { name: graduation, label: Graduation, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
               - { name: quizzes, label: Quizzes, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
@@ -205,6 +205,13 @@ collections:
               - { name: fun-day-2, label: "Fun day (portrait)", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
               - { name: kg-class, label: "Kindergarten class", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
               - { name: ict, label: "Proud learners", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: yellow-day, label: "Yellow Day", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: anniversary, label: "School Anniversary", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: open-day, label: "Open Day", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: graduation-dance, label: "Graduation performance", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: graduate-portrait, label: "Graduate portrait", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: auditorium-pink, label: "Out and about", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: march-past, label: "March past", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
           - name: gallery
             label: Gallery
             widget: list
