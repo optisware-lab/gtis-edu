@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CalendarDays, Check } from "lucide-react";
 import { HomeHero } from "@/components/sections/HomeHero";
+import { HighlightsSection } from "@/components/sections/HighlightsSection";
 import { DepartmentCards } from "@/components/sections/DepartmentCards";
 import { ValuesSlider, type ValueSlide } from "@/components/sections/ValuesSlider";
 import { LearnCarousel, type LearnSlide } from "@/components/sections/LearnCarousel";
@@ -75,6 +76,7 @@ export default function HomePage() {
   return (
     <>
       <HomeHero />
+      <HighlightsSection />
 
       {/* Intro + departments */}
       <section id="intro" aria-labelledby="intro-heading" className="relative scroll-mt-24 overflow-hidden py-24 sm:py-28">

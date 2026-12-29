@@ -223,6 +223,27 @@
       "caption": "March past",
       "width": 1080,
       "height": 607
+    },
+    "school-band": {
+      "src": "/images/gtis/school-band.webp",
+      "alt": "The GTIS school band in white, with trombones and drums, standing behind their leader and his mace on the field",
+      "caption": "The GTIS band",
+      "width": 1080,
+      "height": 810
+    },
+    "nkrumah-words": {
+      "src": "/images/gtis/nkrumah-words.webp",
+      "alt": "A man in a colourful printed shirt beside a white wall with the words: I am not African because I was born in Africa, but because Africa was born in me. Dr. Kwame Nkrumah",
+      "caption": "Words to grow up with",
+      "width": 810,
+      "height": 1080
+    },
+    "nkrumah-visit": {
+      "src": "/images/gtis/nkrumah-visit.webp",
+      "alt": "GTIS pupils in white tops and jeans posing and smiling in front of portraits of Dr. Kwame Nkrumah",
+      "caption": "In Nkrumah’s footsteps",
+      "width": 1080,
+      "height": 810
     }
   },
   "gallery": [
@@ -360,6 +381,16 @@
       "id": "g27",
       "category": "Excursions",
       "slot": "community"
+    },
+    {
+      "id": "g28",
+      "category": "Excursions",
+      "slot": "nkrumah-visit"
+    },
+    {
+      "id": "g29",
+      "category": "Excursions",
+      "slot": "nkrumah-words"
     }
   ]
 }

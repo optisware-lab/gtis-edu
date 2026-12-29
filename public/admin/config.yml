@@ -213,6 +213,9 @@ collections:
               - { name: graduate-portrait, label: "Graduate portrait", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
               - { name: auditorium-pink, label: "Out and about", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
               - { name: march-past, label: "March past", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: school-band, label: "School band (home page)", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: nkrumah-visit, label: "Nkrumah visit, pupils", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: nkrumah-words, label: "Nkrumah visit, quote wall", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
           - name: gallery
             label: Gallery
             widget: list

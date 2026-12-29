@@ -42,7 +42,7 @@ export function HomeHero() {
       </div>
 
       <a
-        href="#intro"
+        href="#highlights"
         aria-label="Scroll to content"
         className="absolute bottom-5 left-1/2 hidden h-11 w-11 -translate-x-1/2 place-items-center rounded-full border border-white/50 bg-navy-950/50 text-white transition hover:bg-navy-950/80 lg:grid"
       >
