@@ -1,11 +1,12 @@
 import { PageHero } from "@/components/sections/PageHero";
 import { AdmissionsCTA } from "@/components/sections/AdmissionsCTA";
+import { PanPhoto } from "@/components/effects/PanPhoto";
 import { Photo } from "@/components/ui/Photo";
 import { ClipReveal, Reveal } from "@/components/ui/Reveal";
 import { SectionHeading, Em } from "@/components/ui/SectionHeading";
 import { iconMap } from "@/components/ui/icons";
 import { ButtonLink } from "@/components/ui/Button";
-import { activities, site } from "@/lib/content";
+import { activities, getSlot, site } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
@@ -56,11 +57,18 @@ export default function StudentLifePage() {
         />
         <div className="mt-16 space-y-20 sm:space-y-28">
           {activities.map((a, i) => {
+            const photo = getSlot(a.photoKey);
+            // Portrait photos would lose most of their height in a wide frame, so they pan instead.
+            const tall = Boolean(photo.src && photo.width && photo.height && photo.height >= photo.width);
             const Icon = iconMap[a.icon] ?? iconMap.sparkles;
             return (
               <article id={a.key} key={a.key} className="grid scroll-mt-28 items-center gap-10 lg:grid-cols-12 lg:gap-16">
                 <ClipReveal className={`relative aspect-[16/11] overflow-hidden rounded-[var(--radius-card)] lg:col-span-7 ${i % 2 ? "lg:order-2" : ""}`}>
-                  <Photo slot={a.photoKey} sizes="(min-width: 1024px) 58vw, 100vw" className="h-full w-full" />
+                  {tall ? (
+                    <PanPhoto slot={a.photoKey} sizes="(min-width: 1024px) 58vw, 100vw" className="h-full w-full" />
+                  ) : (
+                    <Photo slot={a.photoKey} sizes="(min-width: 1024px) 58vw, 100vw" className="h-full w-full" />
+                  )}
                 </ClipReveal>
                 <Reveal className="lg:col-span-5" delay={0.1}>
                   <span className="grid h-14 w-14 place-items-center rounded-2xl bg-navy-900 text-gold-300">

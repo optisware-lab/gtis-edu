@@ -47,20 +47,10 @@
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 
-  --animate-marquee: marquee 40s linear infinite;
   --animate-float: float 7s ease-in-out infinite;
   --animate-float-slow: float 11s ease-in-out infinite;
   --animate-spin-slow: spin 40s linear infinite;
-  --animate-kenburns: kenburns 22s var(--ease-out-expo) forwards;
 
-  @keyframes marquee {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
-  }
-  @keyframes kenburns {
-    from { transform: scale(1.14); }
-    to { transform: scale(1); }
-  }
   @keyframes float {
     0%, 100% { transform: translateY(0); }
     50% { transform: translateY(-16px); }
@@ -190,9 +180,130 @@
   .field[aria-invalid="true"] { border-color: #b42318; }
 }
 
+/* ------------------------------------------------------------------ effects */
+@keyframes marquee { to { transform: translate3d(-50%, 0, 0); } }
+@keyframes rise { from { opacity: 0; transform: translate3d(0, 24px, 0); } }
+@keyframes word-rise { from { transform: translate3d(0, 110%, 0); } }
+@keyframes mesh-a { to { transform: translate3d(38%, 26%, 0) scale(1.2); } }
+@keyframes mesh-b { to { transform: translate3d(-34%, 30%, 0) scale(0.9); } }
+@keyframes mesh-c { to { transform: translate3d(30%, -34%, 0) scale(1.15); } }
+@keyframes mesh-d { to { transform: translate3d(-40%, -22%, 0) scale(1.25); } }
+
+@layer components {
+  .hero-rise { animation: rise 0.9s var(--ease-out-expo) var(--d, 0s) backwards; }
+  .word-rise { animation: word-rise 1s var(--ease-out-expo) var(--d, 0s) backwards; }
+
+  /* The photo fades into the hero's blue: downwards on phones, leftwards on desktop */
+  .hero-photo { mask-image: linear-gradient(to bottom, #000 72%, transparent 100%); }
+  @media (min-width: 64rem) {
+    .hero-photo { mask-image: linear-gradient(to right, transparent 0%, rgb(0 0 0 / 0.55) 20%, #000 40%); }
+  }
+
+  /* Real heading text steps aside only once its dots are drawn */
+  .particle-headline[data-effect="ready"] > span { color: transparent !important; }
+  .particle-headline > canvas { z-index: 1; }
+  @media (forced-colors: active) { .particle-headline > canvas { display: none; } }
+
+  .glass-lens {
+    position: absolute;
+    left: 0;
+    top: 0;
+    border-radius: 9999px;
+    pointer-events: none;
+    box-shadow: 0 18px 40px -8px rgb(5 47 79 / 0.6), 0 4px 10px rgb(5 47 79 / 0.35);
+  }
+
+  .marquee-row {
+    overflow: hidden;
+    mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  }
+  .marquee-track { display: flex; width: max-content; animation: marquee 60s linear infinite; }
+  .marquee-reverse { animation-direction: reverse; }
+  .marquee-set { display: flex; flex-shrink: 0; }
+  .marquee:hover .marquee-track,
+  .marquee:has(a:focus-visible) .marquee-track,
+  .marquee[data-paused="true"] .marquee-track,
+  [data-offscreen="true"] .marquee-track { animation-play-state: paused; }
+
+  .tilt-scene { perspective: 900px; }
+  .tilt-card {
+    position: relative;
+    border-radius: var(--radius-card);
+    transition: transform 0.6s var(--ease-out-expo);
+  }
+  .tilt-scene[data-active] .tilt-card { transition-duration: 0.14s; transition-timing-function: ease-out; will-change: transform; }
+  .tilt-shadow {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: 0 34px 60px -20px rgb(5 47 79 / 0.6);
+    opacity: 0.35;
+    transition: opacity 0.4s;
+  }
+  .tilt-scene[data-active] .tilt-shadow { opacity: 1; }
+  .tilt-glare {
+    position: absolute;
+    inset: -50%;
+    background: radial-gradient(circle closest-side, rgb(255 255 255 / 0.42), rgb(255 255 255 / 0.1) 45%, transparent 75%);
+    opacity: 0;
+    transform: translate3d(0, 0, 0);
+    transition: opacity 0.4s;
+  }
+  .tilt-scene[data-active] .tilt-glare { opacity: 1; }
+
+  .spot-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 1.5px;
+    border-radius: var(--radius-card);
+    background: rgb(255 255 255 / 0.14);
+  }
+  .spot-panel {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    border-radius: calc(var(--radius-card) - 1.5px);
+  }
+  .spot-light {
+    position: absolute;
+    left: -22rem;
+    top: -22rem;
+    width: 44rem;
+    height: 44rem;
+    border-radius: 9999px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.45s;
+  }
+  .spot-edge { background: radial-gradient(circle closest-side, var(--color-gold-300), rgb(251 203 51 / 0.7) 40%, transparent 90%); }
+  .spot-glow { background: radial-gradient(circle closest-side, rgb(88 169 222 / 0.3), transparent 70%); }
+  .spot-group[data-lit] .spot-light { opacity: 1; }
+
+  .ascii-stage { --ascii-base: var(--color-navy-900); --ascii-accent: var(--color-gold-600); }
+
+  .mesh-blob { position: absolute; width: 75vmax; height: 75vmax; border-radius: 9999px; animation: 26s ease-in-out infinite alternate; }
+  .mesh-a { left: -28vmax; top: -40vmax; background: radial-gradient(closest-side, rgb(42 143 208 / 0.36), transparent); animation-name: mesh-a; }
+  .mesh-b { right: -26vmax; top: -34vmax; background: radial-gradient(closest-side, rgb(139 29 47 / 0.8), transparent); animation-name: mesh-b; animation-duration: 32s; }
+  .mesh-c { left: 6vmax; bottom: -52vmax; background: radial-gradient(closest-side, rgb(5 47 79 / 0.95), transparent); animation-name: mesh-c; animation-duration: 29s; }
+  .mesh-d { right: -14vmax; bottom: -50vmax; background: radial-gradient(closest-side, rgb(88 169 222 / 0.18), transparent); animation-name: mesh-d; animation-duration: 36s; }
+  [data-offscreen="true"] > .mesh-blob { animation-play-state: paused; }
+
+  .globe { cursor: grab; }
+  .globe[data-dragging] { cursor: grabbing; }
+}
+
+@media print { [data-reveal] { opacity: 1 !important; } }
+
 /* ------------------------------------------------------------------ motion safety */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  /* Still versions: names wrap into plain lists, blobs rest where they are */
+  .marquee-track { animation: none !important; width: auto; }
+  .marquee-set { flex-wrap: wrap; flex-shrink: 1; justify-content: center; }
+  .marquee-copy { display: none; }
+  .marquee-row { mask-image: none; }
+  .mesh-blob { animation: none !important; }
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;

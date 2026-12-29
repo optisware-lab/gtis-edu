@@ -34,6 +34,10 @@ Node.js 20.9 or later is required.
 | `/admin` | Decap CMS editor |
 | `sitemap.xml`, `robots.txt`, `manifest.webmanifest`, `opengraph-image`, `icon.svg` | SEO and sharing |
 
+### Animated effects
+
+Small custom code, no animation library: engines in `src/effects`, React wrappers in `src/components/effects`, shared helpers in `src/lib/motion.ts`. Each engine downloads when it is within 300px of the screen, stops when off screen, and draws a still version under `prefers-reduced-motion`. The smoke that follows the pointer runs on desktop only, loads on the first pointer movement, and blends so that text keeps its contrast (`PALE` and `TINT` in `src/effects/fluid.ts`).
+
 ## 3. Content management
 
 All editable content lives in `content/*.json` and is bundled at build time:

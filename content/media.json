@@ -8,6 +8,13 @@
   },
   "slots": {
     "hero": {
+      "src": "/images/gtis/hero-cap-toss.webp",
+      "alt": "GTIS graduates in purple and gold gowns throwing their caps in the air around a smiling teacher, in front of the school banner",
+      "caption": "Caps in the air",
+      "width": 1080,
+      "height": 1080
+    },
+    "excursion-joy": {
       "src": "/images/gtis/excursion-joy.webp",
       "alt": "GTIS pupils in their colourful school polos cheering with a teacher on a school excursion",
       "caption": "Joy at GTIS",
@@ -232,7 +239,7 @@
     {
       "id": "g1",
       "category": "Excursions",
-      "slot": "hero"
+      "slot": "excursion-joy"
     },
     {
       "id": "g2",

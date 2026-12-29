@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
+import { useReducedMotion } from "@/lib/motion";
 import { ArrowRight, CalendarDays, GraduationCap, Mail, Menu, Phone, X } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
 import { Photo } from "@/components/ui/Photo";

@@ -183,6 +183,7 @@ collections:
             widget: object
             fields:
               - { name: hero, label: Homepage hero, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
+              - { name: excursion-joy, label: "Excursion joy", widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
               - { name: welcome, label: Welcome section, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
               - { name: preschool, label: Preschool, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }
               - { name: primary, label: Primary, widget: object, fields: [{ name: src, label: Photo, widget: image, required: false }, { name: alt, label: Alt text, widget: string }, { name: caption, label: Caption, widget: string }] }

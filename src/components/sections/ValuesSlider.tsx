@@ -1,6 +1,7 @@
 "use client";
 
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
+import { useReducedMotion } from "@/lib/motion";
 import { useEffect, useState } from "react";
 import { Pause, Play } from "lucide-react";
 import { Photo } from "@/components/ui/Photo";
@@ -48,7 +49,15 @@ export function ValuesSlider({ slides }: { slides: ValueSlide[] }) {
               <p className="mt-3 text-sm font-bold uppercase tracking-[0.14em]" style={{ color: s.color }}>
                 {s.subtitle}
               </p>
-              <p className="mt-5 max-w-md text-[1.05rem] leading-relaxed text-muted">{s.text}</p>
+              {/* Hidden copies hold the height of the longest text, so nothing below moves */}
+              <div className="mt-5 grid max-w-md text-[1.05rem] leading-relaxed text-muted">
+                <p className="col-start-1 row-start-1">{s.text}</p>
+                {slides.map((v) => (
+                  <p key={v.title} className="invisible col-start-1 row-start-1" aria-hidden="true">
+                    {v.text}
+                  </p>
+                ))}
+              </div>
               <span className="mt-6 block h-[3px] w-12 rounded-full" style={{ background: s.color }} aria-hidden="true" />
             </div>
             <div className="relative">

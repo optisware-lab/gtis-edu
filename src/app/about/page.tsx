@@ -1,6 +1,7 @@
 import { ExternalLink } from "lucide-react";
 import { PageHero } from "@/components/sections/PageHero";
 import { AdmissionsCTA } from "@/components/sections/AdmissionsCTA";
+import { GlobeSection } from "@/components/sections/GlobeSection";
 import { Photo } from "@/components/ui/Photo";
 import { ClipReveal, Reveal } from "@/components/ui/Reveal";
 import { SectionHeading, Em } from "@/components/ui/SectionHeading";
@@ -182,6 +183,8 @@ export default function AboutPage() {
           <span className="brand-stripe h-2 w-24 rounded-full" aria-hidden="true" />
         </Reveal>
       </section>
+
+      <GlobeSection />
 
       {/* Philosophy & values */}
       <section aria-labelledby="values-heading" className="container-x py-24 sm:py-32">

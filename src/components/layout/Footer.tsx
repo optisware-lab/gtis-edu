@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { FooterSmoke } from "@/components/effects/FluidCursor";
 import { Logo } from "@/components/ui/Logo";
 import { FacebookIcon, InstagramIcon, WhatsAppIcon } from "@/components/ui/icons";
 import { departments, mapEmbedSrc, mapLinkHref, site, whatsappHref } from "@/lib/content";
@@ -8,7 +9,8 @@ import { mainNav } from "./nav";
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="bg-white text-ink" aria-labelledby="footer-heading">
+    <footer className="relative isolate bg-white text-ink" aria-labelledby="footer-heading">
+      <FooterSmoke />
       <div className="brand-stripe h-1.5" aria-hidden="true" />
       <h2 id="footer-heading" className="sr-only">
         Footer
@@ -18,7 +20,7 @@ export function Footer() {
           <Link href="/" className="inline-block rounded-lg" aria-label="GTIS home">
             <Logo tone="dark" size={68} />
           </Link>
-          <p className="mt-5 text-sm font-bold uppercase tracking-[0.14em] text-gold-700">{site.motto}</p>
+          <p className="mt-5 text-sm font-bold uppercase tracking-[0.14em] text-[#6b4c00]">{site.motto}</p>
           <p className="mt-3 max-w-sm text-[0.95rem] leading-relaxed text-muted">
             A caring Preschool, Primary and Junior High School in Community 1, Tema, where every child is treasured and
             grows in integrity and excellence. Established September 2006.

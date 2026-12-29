@@ -9,11 +9,15 @@ import { MomentsSection } from "@/components/sections/MomentsSection";
 import { NewsCard } from "@/components/sections/NewsCard";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { AdmissionsCTA } from "@/components/sections/AdmissionsCTA";
+import { AsciiShapes } from "@/components/effects/AsciiShapes";
+import { NameMarquee } from "@/components/effects/NameMarquee";
+import { MeshGradient } from "@/components/effects/PauseOffscreen";
+import { WordReveal } from "@/components/effects/WordReveal";
 import { Counter } from "@/components/ui/Counter";
 import { Reveal } from "@/components/ui/Reveal";
 import { Em } from "@/components/ui/SectionHeading";
 import { FacebookIcon } from "@/components/ui/icons";
-import { formatDate, getNews, getUpcomingEvents, site, yearsSinceFounding } from "@/lib/content";
+import { activities, departments, formatDate, getNews, getUpcomingEvents, site, yearsSinceFounding } from "@/lib/content";
 
 // Rebuild daily so "upcoming events" and the years counter stay current.
 export const revalidate = 86400;
@@ -59,6 +63,9 @@ const circles: CircleItem[] = [
   { key: "adventure", title: "Adventure & play", slot: "adventure", href: "/student-life#adventure" },
 ];
 
+const classNames = departments.flatMap((d) => (d.levels ?? [d.name]).map((label) => ({ label, href: `/academics/${d.slug}` })));
+const eventNames = activities.map((a) => ({ label: a.title, href: `/student-life#${a.key}` }));
+
 export default function HomePage() {
   const news = getNews();
   const upcoming = getUpcomingEvents();
@@ -71,19 +78,22 @@ export default function HomePage() {
 
       {/* Intro + departments */}
       <section id="intro" aria-labelledby="intro-heading" className="relative scroll-mt-24 overflow-hidden py-24 sm:py-28">
-        <span className="bubble -right-16 top-10 h-48 w-48 bg-navy-100" aria-hidden="true" />
         <div className="container-x relative">
-          <Reveal className="max-w-3xl">
-            <h2 id="intro-heading" className="text-[clamp(1.9rem,4.4vw,3.2rem)] font-extrabold uppercase leading-[1.05] tracking-tight text-navy-900">
-              Where excellence is guided by integrity
-            </h2>
-            <span className="accent-rule mt-5" aria-hidden="true" />
-            <p className="mt-6 text-[1.05rem] leading-relaxed text-muted">
-              Since September 2006, Golden Treasures International School has offered a caring, values-driven education in
-              Community 1, Tema. Children can begin in Preschool and grow with us through Primary to the end of Junior High
-              School.
-            </p>
-          </Reveal>
+          <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+            <div className="lg:col-span-7">
+              <Reveal>
+                <h2 id="intro-heading" className="text-[clamp(1.9rem,4.4vw,3.2rem)] font-extrabold uppercase leading-[1.05] tracking-tight text-navy-900">
+                  Where excellence is guided by integrity
+                </h2>
+                <span className="accent-rule mt-5" aria-hidden="true" />
+              </Reveal>
+              <WordReveal
+                className="mt-7 text-[clamp(1.35rem,2.3vw,1.85rem)] font-medium leading-snug text-ink"
+                text="Since September 2006, Golden Treasures International School has offered a caring, values-driven education in Community 1, Tema. Children can begin in Preschool and grow with us through Primary to the end of Junior High School."
+              />
+            </div>
+            <AsciiShapes className="lg:col-span-5" />
+          </div>
           <div className="mt-14">
             <DepartmentCards />
           </div>
@@ -134,6 +144,11 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Classes and events */}
+      <section aria-label="Our classes and events" className="pb-20 sm:pb-24">
+        <NameMarquee top={classNames} bottom={eventNames} />
+      </section>
+
       {/* Celebrations */}
       <section aria-labelledby="celebrate-heading" className="relative overflow-hidden bg-ivory-100 py-24 sm:py-28">
         <div className="container-x">
@@ -143,8 +158,7 @@ export default function HomePage() {
 
       {/* Numbers */}
       <section aria-labelledby="numbers-heading" className="on-dark relative isolate overflow-hidden bg-navy-900 py-20 text-white sm:py-24">
-        <span className="bubble -right-20 -top-20 h-72 w-72 bg-white/10" aria-hidden="true" />
-        <span className="bubble -bottom-24 left-10 h-60 w-60 bg-gold-400/15" aria-hidden="true" />
+        <MeshGradient />
         <div className="container-x relative">
           <Reveal className="text-center">
             <h2 id="numbers-heading" className="text-[clamp(1.8rem,4vw,2.8rem)] font-light leading-tight">
@@ -165,7 +179,7 @@ export default function HomePage() {
                     <Counter value={s.value} from={s.from} />
                     <span className="text-gold-300">{s.suffix}</span>
                   </span>
-                  <span aria-hidden="true" className="mx-auto mt-3 block max-w-[12rem] text-sm leading-snug text-white/80">
+                  <span aria-hidden="true" className="mx-auto mt-3 block max-w-[12rem] text-sm leading-snug text-white">
                     {s.label}
                   </span>
                 </dd>

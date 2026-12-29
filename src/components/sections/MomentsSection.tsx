@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlassLens } from "@/components/effects/GlassLens";
 import { Photo } from "@/components/ui/Photo";
 import { Reveal } from "@/components/ui/Reveal";
 import { ButtonLink } from "@/components/ui/Button";
@@ -41,14 +42,22 @@ export function MomentsSection() {
             const slot = getSlot(t.slot);
             return (
               <Reveal as="li" key={t.slot} delay={i * 0.08} className={`group relative overflow-hidden rounded-[1.75rem] ${t.className}`}>
-                <Photo
-                  slot={t.slot}
-                  showCaption={false}
-                  sizes="(min-width: 1024px) 50vw, 100vw"
-                  className="absolute inset-0 h-full w-full transition-transform duration-[1.4s] ease-[var(--ease-out-expo)] group-hover:scale-[1.06]"
-                />
-                <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/80 via-navy-950/10 to-transparent" />
-                <span className="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-white/95 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.1em] text-navy-900 shadow-soft">
+                {i === 0 ? (
+                  <GlassLens className="absolute inset-0" restX={0.3} restY={0.38}>
+                    <Photo slot={t.slot} showCaption={false} sizes="(min-width: 1024px) 50vw, 100vw" className="absolute inset-0 h-full w-full" />
+                  </GlassLens>
+                ) : (
+                  <>
+                    <Photo
+                      slot={t.slot}
+                      showCaption={false}
+                      sizes="(min-width: 1024px) 50vw, 100vw"
+                      className="absolute inset-0 h-full w-full transition-transform duration-[1.4s] ease-[var(--ease-out-expo)] group-hover:scale-[1.06]"
+                    />
+                    <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/80 via-navy-950/10 to-transparent" />
+                  </>
+                )}
+                <span className="pointer-events-none absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-white/95 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.1em] text-navy-900 shadow-soft">
                   <span className="h-2 w-2 rounded-full bg-gold-400" aria-hidden="true" />
                   {slot.caption}
                 </span>
@@ -67,7 +76,7 @@ export function MomentsSection() {
                 Visit our school <span aria-hidden="true">›</span>
               </Link>
             </div>
-            <p className="mt-6 text-xs font-bold uppercase tracking-[0.18em] text-navy-950/70">{site.motto}</p>
+            <p className="mt-6 text-xs font-bold uppercase tracking-[0.18em] text-navy-950">{site.motto}</p>
           </Reveal>
         </ul>
       </div>
